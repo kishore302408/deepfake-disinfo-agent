@@ -1,8 +1,22 @@
 # Proactive Deepfake and Disinformation Agent
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/deploy?repository=kishore302408/deepfake-disinfo-agent&branch=main&mainModule=dashboard/app.py)
+
 An autonomous multi-modal agentic system built for **CyberPeace ISR Hackathon — Problem 1: Agentic AI Tools**. It continuously watches simulated social, messaging, and video feeds, orchestrates 8 forensic verification tools, detects coordinated multi-account spread, ranks items by `confidence × harm × spread`, and explains every verdict in plain language — choosing `"uncertain"` instead of guessing when evidence is weak or conflicting.
 
-## Quick Start (One-Command Run)
+## Deploy to Streamlit Community Cloud
+
+Click the button above or open **[Deploy on Streamlit Community Cloud](https://share.streamlit.io/deploy?repository=kishore302408/deepfake-disinfo-agent&branch=main&mainModule=dashboard/app.py)** (or go to [share.streamlit.io](https://share.streamlit.io/) -> **Create app**):
+
+- **Repository:** `kishore302408/deepfake-disinfo-agent`
+- **Branch:** `main`
+- **Main file path:** `dashboard/app.py`
+- **Optional App Secrets** (only needed if you want LLM tool-calling enabled instead of the built-in offline rule agent):
+  ```toml
+  OPENAI_API_KEY = "sk-..."
+  ```
+
+## Quick Start (Local One-Command Run)
 
 ```bash
 pip install -r requirements.txt

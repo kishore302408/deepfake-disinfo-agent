@@ -8,16 +8,16 @@ altair>=5.0.0
 matplotlib>=3.8.0
 pydantic>=2.0.0
 python-dotenv>=1.0.0
-torch>=2.1.0
-torchvision>=0.16.0
-transformers>=4.40.0
 openai>=1.30.0
 google-genai>=1.0.0
 anthropic>=0.30.0
-pytest>=8.0.0
-# Optional enhancements (tools automatically use them if installed, with built-in fallbacks):
+# Optional enhancements (automatically used if installed, with built-in fallbacks):
+# torch>=2.1.0
+# torchvision>=0.16.0
+# transformers>=4.40.0
+# opencv-python-headless>=4.9.0
 # imagehash>=4.3.1
-# opencv-python>=4.9.0
 # librosa>=0.10.0
 # sentence-transformers>=3.0.0
 # faiss-cpu>=1.8.0
+# pytest>=8.0.0
