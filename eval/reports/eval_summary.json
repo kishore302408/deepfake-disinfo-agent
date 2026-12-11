@@ -1,0 +1,39 @@
+{
+  "total_items": 44,
+  "exact_accuracy": 0.9773,
+  "harmful_precision": 1.0,
+  "harmful_recall": 1.0,
+  "harmful_f1": 1.0,
+  "false_alarm_rate": 0.0,
+  "hard_negative_total": 7,
+  "hard_negative_false_alarms": 0,
+  "hard_negative_far": 0.0,
+  "abstain_count": 3,
+  "abstain_rate": 0.0682,
+  "confusion_matrix": {
+    "likely_fake": {
+      "likely_fake": 17,
+      "misleading_context": 0,
+      "uncertain": 0,
+      "real": 0
+    },
+    "misleading_context": {
+      "likely_fake": 1,
+      "misleading_context": 6,
+      "uncertain": 0,
+      "real": 0
+    },
+    "uncertain": {
+      "likely_fake": 0,
+      "misleading_context": 0,
+      "uncertain": 3,
+      "real": 0
+    },
+    "real": {
+      "likely_fake": 0,
+      "misleading_context": 0,
+      "uncertain": 0,
+      "real": 17
+    }
+  }
+}

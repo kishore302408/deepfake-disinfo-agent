@@ -1,0 +1,82 @@
+{
+  "fresh_001": {
+    "verdict": "real",
+    "category": "fresh_real",
+    "generator_family": "none"
+  },
+  "fresh_002": {
+    "verdict": "real",
+    "category": "fresh_real",
+    "generator_family": "none"
+  },
+  "fresh_003": {
+    "verdict": "real",
+    "category": "fresh_real",
+    "generator_family": "none"
+  },
+  "fresh_004": {
+    "verdict": "real",
+    "category": "fresh_hard_negative",
+    "generator_family": "none"
+  },
+  "fresh_005": {
+    "verdict": "real",
+    "category": "fresh_hard_negative_blur",
+    "generator_family": "none"
+  },
+  "fresh_006": {
+    "verdict": "likely_fake",
+    "category": "ai_generated_unseen",
+    "generator_family": "family_b"
+  },
+  "fresh_007": {
+    "verdict": "likely_fake",
+    "category": "ai_generated_unseen",
+    "generator_family": "family_b"
+  },
+  "fresh_008": {
+    "verdict": "likely_fake",
+    "category": "ai_generated_unseen",
+    "generator_family": "family_b"
+  },
+  "fresh_009": {
+    "verdict": "likely_fake",
+    "category": "ai_generated_unseen",
+    "generator_family": "family_b"
+  },
+  "fresh_010": {
+    "verdict": "misleading_context",
+    "category": "fresh_recycled",
+    "generator_family": "none"
+  },
+  "fresh_011": {
+    "verdict": "misleading_context",
+    "category": "fresh_recycled",
+    "generator_family": "none"
+  },
+  "fresh_012": {
+    "verdict": "uncertain",
+    "category": "fresh_uncertain",
+    "generator_family": "none"
+  },
+  "fresh_013": {
+    "verdict": "likely_fake",
+    "category": "fresh_audio_spoof",
+    "generator_family": "tts_v1"
+  },
+  "fresh_014": {
+    "verdict": "real",
+    "category": "fresh_audio_real",
+    "generator_family": "none"
+  },
+  "fresh_015": {
+    "verdict": "likely_fake",
+    "category": "fresh_video_deepfake",
+    "generator_family": "face_swap_v1"
+  },
+  "fresh_016": {
+    "verdict": "likely_fake",
+    "category": "fresh_text_ta",
+    "generator_family": "none"
+  }
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "filename": "orig_flood_2019.jpg",
+    "path": "feed/known_originals/orig_flood_2019.jpg",
+    "title": "Chennai suburban floodwater archival photo",
+    "captured_date": "2019-11-14",
+    "location": "Chennai"
+  },
+  {
+    "filename": "orig_bridge_2018.jpg",
+    "path": "feed/known_originals/orig_bridge_2018.jpg",
+    "title": "Old steel railway span demolition",
+    "captured_date": "2018-06-22",
+    "location": "Central Yard"
+  },
+  {
+    "filename": "orig_rally_2020.jpg",
+    "path": "feed/known_originals/orig_rally_2020.jpg",
+    "title": "Civic gathering at public square",
+    "captured_date": "2020-02-09",
+    "location": "City Square"
+  },
+  {
+    "filename": "orig_fire_2017.jpg",
+    "path": "feed/known_originals/orig_fire_2017.jpg",
+    "title": "Market warehouse electrical fire",
+    "captured_date": "2017-08-19",
+    "location": "Old Market"
+  },
+  {
+    "filename": "orig_hail_2022.jpg",
+    "path": "feed/known_originals/orig_hail_2022.jpg",
+    "title": "April hailstorm street view",
+    "captured_date": "2022-04-03",
+    "location": "North Sector"
+  },
+  {
+    "filename": "orig_hospital_2021.jpg",
+    "path": "feed/known_originals/orig_hospital_2021.jpg",
+    "title": "District hospital exterior wing",
+    "captured_date": "2021-05-11",
+    "location": "Ward 4"
+  },
+  {
+    "filename": "orig_train_2020.jpg",
+    "path": "feed/known_originals/orig_train_2020.jpg",
+    "title": "Freight siding maintenance incident",
+    "captured_date": "2020-09-14",
+    "location": "East Depot"
+  },
+  {
+    "filename": "orig_solar_2023.jpg",
+    "path": "feed/known_originals/orig_solar_2023.jpg",
+    "title": "Solar roof installation campus",
+    "captured_date": "2023-07-28",
+    "location": "Tech Park"
+  }
+]

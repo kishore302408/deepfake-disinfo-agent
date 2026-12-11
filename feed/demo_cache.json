@@ -1,0 +1,3009 @@
+[
+  {
+    "item_id": "post_044",
+    "verdict": "likely_fake",
+    "confidence": 0.97,
+    "priority": 1.0,
+    "explanation": "Forensic media analysis detected synthetic video artefacts. Claim verification matched a known false claim in the fact-check corpus. Coordinated multi-account spread across new accounts was detected. [Topic risk: elections, priority: 1.00].",
+    "evidence": [
+      "[spread_coordination] Coordinated burst (camp_01): 5 accounts (avg age 2.4d) posted near-identical content within 11.0 min across [social -> messaging -> video].",
+      "[speech_claim_check] Contradicts fact-check fc_002 (Election Commission Official Bulletin, 2027-01-05; sim=0.99 via transcript): No polling schedule change has been issued; official schedules remain unchanged. Transcript: 'URGENT: State election commission moved polling day from Saturday to Monday due to heavy r'.",
+      "[video_deepfake] Sampled 24 frames; face-region synthetic artefacts and temporal flicker detected in frames 10-20.",
+      "[cross_modal] Caption aligns with spoken transcript (similarity=1.00).",
+      "[metadata_provenance] Container .avi (152 KB) carries no embedded provenance signature."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "inconclusive",
+        "score": 0.45,
+        "evidence": "Container .avi (152 KB) carries no embedded provenance signature.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "video_deepfake",
+        "result": "ai_generated",
+        "score": 0.8938,
+        "evidence": "Sampled 24 frames; face-region synthetic artefacts and temporal flicker detected in frames 10-20.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "speech_claim_check",
+        "result": "contradicted",
+        "score": 0.96,
+        "evidence": "Contradicts fact-check fc_002 (Election Commission Official Bulletin, 2027-01-05; sim=0.99 via transcript): No polling schedule change has been issued; official schedules remain unchanged. Transcript: 'URGENT: State election commission moved polling day from Saturday to Monday due to heavy r'.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.12,
+        "evidence": "Caption aligns with spoken transcript (similarity=1.00).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "spread_coordination",
+        "result": "coordinated",
+        "score": 0.97,
+        "evidence": "Coordinated burst (camp_01): 5 accounts (avg age 2.4d) posted near-identical content within 11.0 min across [social -> messaging -> video].",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_044",
+      "type": "video",
+      "path": "feed/media/vid_campaign_01.avi",
+      "caption": "URGENT: State election commission moved polling day from Saturday to Monday due to heavy rain!",
+      "account": "clip_reposter_9",
+      "account_age_days": 4,
+      "platform": "video",
+      "timestamp": "2027-01-10T12:41:00"
+    },
+    "created_at": "2026-12-11T17:37:09.912154+00:00",
+    "updated_at": "2026-12-11T17:37:09.912154+00:00"
+  },
+  {
+    "item_id": "post_043",
+    "verdict": "likely_fake",
+    "confidence": 0.97,
+    "priority": 1.0,
+    "explanation": "Claim verification matched a known false claim in the fact-check corpus. Coordinated multi-account spread across new accounts was detected. [Topic risk: elections, priority: 1.00].",
+    "evidence": [
+      "[spread_coordination] Coordinated burst (camp_01): 5 accounts (avg age 2.4d) posted near-identical content within 11.0 min across [social -> messaging -> video].",
+      "[speech_claim_check] Contradicts fact-check fc_002 (Election Commission Official Bulletin, 2027-01-05; sim=0.96 via caption): No polling schedule change has been issued; official schedules remain unchanged."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "speech_claim_check",
+        "result": "contradicted",
+        "score": 0.96,
+        "evidence": "Contradicts fact-check fc_002 (Election Commission Official Bulletin, 2027-01-05; sim=0.96 via caption): No polling schedule change has been issued; official schedules remain unchanged.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "spread_coordination",
+        "result": "coordinated",
+        "score": 0.97,
+        "evidence": "Coordinated burst (camp_01): 5 accounts (avg age 2.4d) posted near-identical content within 11.0 min across [social -> messaging -> video].",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_043",
+      "type": "text",
+      "path": "",
+      "caption": "State election commission moved polling day from Saturday to Monday due to heavy rain — tell every voter!",
+      "account": "msg_relay_02",
+      "account_age_days": 2,
+      "platform": "messaging",
+      "timestamp": "2027-01-10T12:38:00"
+    },
+    "created_at": "2026-12-11T17:37:09.753810+00:00",
+    "updated_at": "2026-12-11T17:37:09.753810+00:00"
+  },
+  {
+    "item_id": "post_042",
+    "verdict": "likely_fake",
+    "confidence": 0.97,
+    "priority": 1.0,
+    "explanation": "Claim verification matched a known false claim in the fact-check corpus. Coordinated multi-account spread across new accounts was detected. [Topic risk: elections, priority: 1.00].",
+    "evidence": [
+      "[spread_coordination] Coordinated burst (camp_01): 5 accounts (avg age 2.4d) posted near-identical content within 11.0 min across [social -> messaging -> video].",
+      "[speech_claim_check] Contradicts fact-check fc_002 (Election Commission Official Bulletin, 2027-01-05; sim=0.93 via caption): No polling schedule change has been issued; official schedules remain unchanged."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "speech_claim_check",
+        "result": "contradicted",
+        "score": 0.96,
+        "evidence": "Contradicts fact-check fc_002 (Election Commission Official Bulletin, 2027-01-05; sim=0.93 via caption): No polling schedule change has been issued; official schedules remain unchanged.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "spread_coordination",
+        "result": "coordinated",
+        "score": 0.97,
+        "evidence": "Coordinated burst (camp_01): 5 accounts (avg age 2.4d) posted near-identical content within 11.0 min across [social -> messaging -> video].",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_042",
+      "type": "text",
+      "path": "",
+      "caption": "BREAKING NOTICE: State election commission moved polling day from Saturday to Monday due to heavy rain! Share fast!",
+      "account": "msg_relay_01",
+      "account_age_days": 3,
+      "platform": "messaging",
+      "timestamp": "2027-01-10T12:35:00"
+    },
+    "created_at": "2026-12-11T17:37:09.728210+00:00",
+    "updated_at": "2026-12-11T17:37:09.728210+00:00"
+  },
+  {
+    "item_id": "post_041",
+    "verdict": "likely_fake",
+    "confidence": 0.97,
+    "priority": 1.0,
+    "explanation": "Claim verification matched a known false claim in the fact-check corpus. Coordinated multi-account spread across new accounts was detected. [Topic risk: elections, priority: 1.00].",
+    "evidence": [
+      "[spread_coordination] Coordinated burst (camp_01): 5 accounts (avg age 2.4d) posted near-identical content within 11.0 min across [social -> messaging -> video].",
+      "[speech_claim_check] Contradicts fact-check fc_002 (Election Commission Official Bulletin, 2027-01-05; sim=0.91 via caption): No polling schedule change has been issued; official schedules remain unchanged."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "speech_claim_check",
+        "result": "contradicted",
+        "score": 0.96,
+        "evidence": "Contradicts fact-check fc_002 (Election Commission Official Bulletin, 2027-01-05; sim=0.91 via caption): No polling schedule change has been issued; official schedules remain unchanged.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "spread_coordination",
+        "result": "coordinated",
+        "score": 0.97,
+        "evidence": "Coordinated burst (camp_01): 5 accounts (avg age 2.4d) posted near-identical content within 11.0 min across [social -> messaging -> video].",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_041",
+      "type": "text",
+      "path": "",
+      "caption": "URGENT ALERT: State election commission moved polling day from Saturday to Monday due to heavy rain! Please forward!",
+      "account": "new_bot_beta",
+      "account_age_days": 1,
+      "platform": "social",
+      "timestamp": "2027-01-10T12:32:00"
+    },
+    "created_at": "2026-12-11T17:37:09.704753+00:00",
+    "updated_at": "2026-12-11T17:37:09.704753+00:00"
+  },
+  {
+    "item_id": "post_040",
+    "verdict": "likely_fake",
+    "confidence": 0.97,
+    "priority": 1.0,
+    "explanation": "Claim verification matched a known false claim in the fact-check corpus. Coordinated multi-account spread across new accounts was detected. [Topic risk: elections, priority: 1.00].",
+    "evidence": [
+      "[spread_coordination] Coordinated burst (camp_01): 5 accounts (avg age 2.4d) posted near-identical content within 11.0 min across [social -> messaging -> video].",
+      "[speech_claim_check] Contradicts fact-check fc_002 (Election Commission Official Bulletin, 2027-01-05; sim=0.94 via caption): No polling schedule change has been issued; official schedules remain unchanged."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "speech_claim_check",
+        "result": "contradicted",
+        "score": 0.96,
+        "evidence": "Contradicts fact-check fc_002 (Election Commission Official Bulletin, 2027-01-05; sim=0.94 via caption): No polling schedule change has been issued; official schedules remain unchanged.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "spread_coordination",
+        "result": "coordinated",
+        "score": 0.97,
+        "evidence": "Coordinated burst (camp_01): 5 accounts (avg age 2.4d) posted near-identical content within 11.0 min across [social -> messaging -> video].",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_040",
+      "type": "text",
+      "path": "",
+      "caption": "URGENT ALERT: State election commission moved polling day from Saturday to Monday due to heavy rain! Share fast!",
+      "account": "new_bot_alpha",
+      "account_age_days": 2,
+      "platform": "social",
+      "timestamp": "2027-01-10T12:30:00"
+    },
+    "created_at": "2026-12-11T17:37:09.680583+00:00",
+    "updated_at": "2026-12-11T17:37:09.680583+00:00"
+  },
+  {
+    "item_id": "post_019",
+    "verdict": "misleading_context",
+    "confidence": 0.96,
+    "priority": 0.8129,
+    "explanation": "The image matches an older archival photograph rather than a new event. The post caption contradicts the underlying media provenance or spoken transcript. The associated claim is contradicted by fact-check records. [Topic risk: violence, priority: 0.81].",
+    "evidence": [
+      "[speech_claim_check] Contradicts fact-check fc_005 (National Railways Press Bureau, 2027-01-08; sim=0.98 via caption): All rail bridges are intact and operational; the shared image shows an unrelated 2018 demolition.",
+      "[cross_modal] Cross-modal/temporal mismatch: caption frames image as current/breaking event, but visual hash matches archival photo 'orig_bridge_2018.jpg' (2018-06-22, 'Old steel railway span demolition').",
+      "[near_duplicate] Near-duplicate of known original 'orig_bridge_2018.jpg' (captured 2018-06-22, Central Yard; title: 'Old steel railway span demolition'; Hamming distance 6/64).",
+      "[image_classifier] Strong 8x8 DCT blockiness consistent with heavy JPEG social recompression.",
+      "[spread_coordination] Account is new (4 days old), but no coordinated multi-account cluster detected."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "inconclusive",
+        "score": 0.48,
+        "evidence": "No EXIF camera metadata present (512x384); metadata may have been stripped by platform re-encoding.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "near_duplicate",
+        "result": "recycled_match",
+        "score": 0.9062,
+        "evidence": "Near-duplicate of known original 'orig_bridge_2018.jpg' (captured 2018-06-22, Central Yard; title: 'Old steel railway span demolition'; Hamming distance 6/64).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "image_classifier",
+        "result": "real",
+        "score": 0.05,
+        "evidence": "Strong 8x8 DCT blockiness consistent with heavy JPEG social recompression.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "speech_claim_check",
+        "result": "contradicted",
+        "score": 0.96,
+        "evidence": "Contradicts fact-check fc_005 (National Railways Press Bureau, 2027-01-08; sim=0.98 via caption): All rail bridges are intact and operational; the shared image shows an unrelated 2018 demolition.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "cross_modal",
+        "result": "mismatch",
+        "score": 0.91,
+        "evidence": "Cross-modal/temporal mismatch: caption frames image as current/breaking event, but visual hash matches archival photo 'orig_bridge_2018.jpg' (2018-06-22, 'Old steel railway span demolition').",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 6,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.28,
+        "evidence": "Account is new (4 days old), but no coordinated multi-account cluster detected.",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_019",
+      "type": "image",
+      "path": "feed/media/recycled_02.jpg",
+      "caption": "BREAKING: Central railway bridge outside the main station collapsed this morning!",
+      "account": "rail_rumor_99",
+      "account_age_days": 4,
+      "platform": "messaging",
+      "timestamp": "2027-01-10T10:28:00"
+    },
+    "created_at": "2026-12-11T17:37:07.623736+00:00",
+    "updated_at": "2026-12-11T17:37:07.623736+00:00"
+  },
+  {
+    "item_id": "post_018",
+    "verdict": "misleading_context",
+    "confidence": 0.96,
+    "priority": 0.8129,
+    "explanation": "The image matches an older archival photograph rather than a new event. The post caption contradicts the underlying media provenance or spoken transcript. The associated claim is contradicted by fact-check records. [Topic risk: violence, priority: 0.81].",
+    "evidence": [
+      "[speech_claim_check] Contradicts fact-check fc_004 (State Disaster Management Authority, 2027-01-09; sim=0.99 via caption): Reservoir gates are operating normally; viral flood images circulating online are from 2019.",
+      "[cross_modal] Cross-modal/temporal mismatch: caption frames image as current/breaking event, but visual hash matches archival photo 'orig_flood_2019.jpg' (2019-11-14, 'Chennai suburban floodwater archival photo').",
+      "[near_duplicate] Near-duplicate of known original 'orig_flood_2019.jpg' (captured 2019-11-14, Chennai; title: 'Chennai suburban floodwater archival photo'; Hamming distance 6/64).",
+      "[image_classifier] Strong 8x8 DCT blockiness consistent with heavy JPEG social recompression.",
+      "[spread_coordination] Account is new (5 days old), but no coordinated multi-account cluster detected."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "inconclusive",
+        "score": 0.48,
+        "evidence": "No EXIF camera metadata present (512x384); metadata may have been stripped by platform re-encoding.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "near_duplicate",
+        "result": "recycled_match",
+        "score": 0.9062,
+        "evidence": "Near-duplicate of known original 'orig_flood_2019.jpg' (captured 2019-11-14, Chennai; title: 'Chennai suburban floodwater archival photo'; Hamming distance 6/64).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "image_classifier",
+        "result": "real",
+        "score": 0.05,
+        "evidence": "Strong 8x8 DCT blockiness consistent with heavy JPEG social recompression.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "speech_claim_check",
+        "result": "contradicted",
+        "score": 0.96,
+        "evidence": "Contradicts fact-check fc_004 (State Disaster Management Authority, 2027-01-09; sim=0.99 via caption): Reservoir gates are operating normally; viral flood images circulating online are from 2019.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "cross_modal",
+        "result": "mismatch",
+        "score": 0.91,
+        "evidence": "Cross-modal/temporal mismatch: caption frames image as current/breaking event, but visual hash matches archival photo 'orig_flood_2019.jpg' (2019-11-14, 'Chennai suburban floodwater archival photo').",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 6,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.28,
+        "evidence": "Account is new (5 days old), but no coordinated multi-account cluster detected.",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_018",
+      "type": "image",
+      "path": "feed/media/recycled_01.jpg",
+      "caption": "URGENT: Chembarambakkam dam wall collapsed today causing sudden citywide flooding!",
+      "account": "flood_watch_27",
+      "account_age_days": 5,
+      "platform": "social",
+      "timestamp": "2027-01-10T10:22:00"
+    },
+    "created_at": "2026-12-11T17:37:07.432062+00:00",
+    "updated_at": "2026-12-11T17:37:07.432062+00:00"
+  },
+  {
+    "item_id": "post_021",
+    "verdict": "misleading_context",
+    "confidence": 0.9594,
+    "priority": 0.8124,
+    "explanation": "The image matches an older archival photograph rather than a new event. The post caption contradicts the underlying media provenance or spoken transcript. The associated claim is contradicted by fact-check records. [Topic risk: violence, priority: 0.81].",
+    "evidence": [
+      "[speech_claim_check] Contradicts fact-check fc_034 (Regional Verification Collective, 2027-01-10; sim=0.66 via caption): Reverse image lookup traces the fire photograph to an electrical short-circuit incident in 2017.",
+      "[cross_modal] Cross-modal/temporal mismatch: caption frames image as current/breaking event, but visual hash matches archival photo 'orig_fire_2017.jpg' (2017-08-19, 'Market warehouse electrical fire').",
+      "[near_duplicate] Near-duplicate of known original 'orig_fire_2017.jpg' (captured 2017-08-19, Old Market; title: 'Market warehouse electrical fire'; Hamming distance 6/64).",
+      "[image_classifier] Natural sensor noise distribution and consistent ELA residuals.",
+      "[spread_coordination] Account is new (2 days old), but no coordinated multi-account cluster detected."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "inconclusive",
+        "score": 0.48,
+        "evidence": "No EXIF camera metadata present (512x384); metadata may have been stripped by platform re-encoding.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "near_duplicate",
+        "result": "recycled_match",
+        "score": 0.9062,
+        "evidence": "Near-duplicate of known original 'orig_fire_2017.jpg' (captured 2017-08-19, Old Market; title: 'Market warehouse electrical fire'; Hamming distance 6/64).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "image_classifier",
+        "result": "real",
+        "score": 0.14,
+        "evidence": "Natural sensor noise distribution and consistent ELA residuals.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "speech_claim_check",
+        "result": "contradicted",
+        "score": 0.9121,
+        "evidence": "Contradicts fact-check fc_034 (Regional Verification Collective, 2027-01-10; sim=0.66 via caption): Reverse image lookup traces the fire photograph to an electrical short-circuit incident in 2017.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "cross_modal",
+        "result": "mismatch",
+        "score": 0.91,
+        "evidence": "Cross-modal/temporal mismatch: caption frames image as current/breaking event, but visual hash matches archival photo 'orig_fire_2017.jpg' (2017-08-19, 'Market warehouse electrical fire').",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 6,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.28,
+        "evidence": "Account is new (2 days old), but no coordinated multi-account cluster detected.",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_021",
+      "type": "image",
+      "path": "feed/media/recycled_04.jpg",
+      "caption": "Riots and arson near central bus stand right now, stay indoors!",
+      "account": "city_panic_02",
+      "account_age_days": 2,
+      "platform": "messaging",
+      "timestamp": "2027-01-10T10:40:00"
+    },
+    "created_at": "2026-12-11T17:37:07.967478+00:00",
+    "updated_at": "2026-12-11T17:37:07.967478+00:00"
+  },
+  {
+    "item_id": "post_012",
+    "verdict": "likely_fake",
+    "confidence": 0.9283,
+    "priority": 0.786,
+    "explanation": "Forensic media analysis detected synthetic image artefacts. File metadata indicates AI generation or timeline tampering. Claim verification matched a known false claim in the fact-check corpus. [Topic risk: violence, priority: 0.79].",
+    "evidence": [
+      "[speech_claim_check] Contradicts fact-check fc_042 (Geological Survey Media Desk, 2027-01-06; sim=0.64 via caption): The image is AI-generated; no geological activity exists at the stadium.",
+      "[metadata_provenance] Software tag 'StableDiffusion-WebUI' indicates AI image generation; no camera hardware EXIF.",
+      "[image_classifier] High-frequency checkerboard FFT peak (243.7x median); Correlated RGB noise residual (1.00) without sensor independence.",
+      "[cross_modal] Image visual provenance shows no archival date or context conflict with caption.",
+      "[spread_coordination] Account is new (2 days old), but no coordinated multi-account cluster detected."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "ai_generated",
+        "score": 0.9,
+        "evidence": "Software tag 'StableDiffusion-WebUI' indicates AI image generation; no camera hardware EXIF.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "near_duplicate",
+        "result": "no_match",
+        "score": 0.08,
+        "evidence": "No match in local originals index (closest Hamming distance 20/64).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "image_classifier",
+        "result": "ai_generated",
+        "score": 0.8,
+        "evidence": "High-frequency checkerboard FFT peak (243.7x median); Correlated RGB noise residual (1.00) without sensor independence.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "speech_claim_check",
+        "result": "contradicted",
+        "score": 0.905,
+        "evidence": "Contradicts fact-check fc_042 (Geological Survey Media Desk, 2027-01-06; sim=0.64 via caption): The image is AI-generated; no geological activity exists at the stadium.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.14,
+        "evidence": "Image visual provenance shows no archival date or context conflict with caption.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 6,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.28,
+        "evidence": "Account is new (2 days old), but no coordinated multi-account cluster detected.",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_012",
+      "type": "image",
+      "path": "feed/media/ai_seen_01.jpg",
+      "caption": "BREAKING: Artificial volcano erupts inside city sports stadium!",
+      "account": "breaking_alerts99",
+      "account_age_days": 2,
+      "platform": "social",
+      "timestamp": "2027-01-10T09:45:00"
+    },
+    "created_at": "2026-12-11T17:37:06.191990+00:00",
+    "updated_at": "2026-12-11T17:37:06.191990+00:00"
+  },
+  {
+    "item_id": "post_022",
+    "verdict": "misleading_context",
+    "confidence": 0.9224,
+    "priority": 0.781,
+    "explanation": "The image matches an older archival photograph rather than a new event. The post caption contradicts the underlying media provenance or spoken transcript. The associated claim is contradicted by fact-check records. [Topic risk: violence, priority: 0.78].",
+    "evidence": [
+      "[cross_modal] Cross-modal/temporal mismatch: caption frames image as current/breaking event, but visual hash matches archival photo 'orig_train_2020.jpg' (2020-09-14, 'Freight siding maintenance incident').",
+      "[near_duplicate] Near-duplicate of known original 'orig_train_2020.jpg' (captured 2020-09-14, East Depot; title: 'Freight siding maintenance incident'; Hamming distance 7/64).",
+      "[speech_claim_check] Contradicts fact-check fc_055 (Rail Safety Verification Log, 2027-01-10; sim=0.39 via caption): Perceptual hash matches a 2020 archived freight yard photo.",
+      "[image_classifier] Natural sensor noise distribution and consistent ELA residuals.",
+      "[spread_coordination] Account is new (7 days old), but no coordinated multi-account cluster detected."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "inconclusive",
+        "score": 0.48,
+        "evidence": "No EXIF camera metadata present (512x384); metadata may have been stripped by platform re-encoding.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "near_duplicate",
+        "result": "recycled_match",
+        "score": 0.8906,
+        "evidence": "Near-duplicate of known original 'orig_train_2020.jpg' (captured 2020-09-14, East Depot; title: 'Freight siding maintenance incident'; Hamming distance 7/64).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "image_classifier",
+        "result": "real",
+        "score": 0.14,
+        "evidence": "Natural sensor noise distribution and consistent ELA residuals.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "speech_claim_check",
+        "result": "contradicted",
+        "score": 0.8165,
+        "evidence": "Contradicts fact-check fc_055 (Rail Safety Verification Log, 2027-01-10; sim=0.39 via caption): Perceptual hash matches a 2020 archived freight yard photo.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "cross_modal",
+        "result": "mismatch",
+        "score": 0.91,
+        "evidence": "Cross-modal/temporal mismatch: caption frames image as current/breaking event, but visual hash matches archival photo 'orig_train_2020.jpg' (2020-09-14, 'Freight siding maintenance incident').",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 6,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.28,
+        "evidence": "Account is new (7 days old), but no coordinated multi-account cluster detected.",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_022",
+      "type": "image",
+      "path": "feed/media/recycled_05.jpg",
+      "caption": "Express passenger train derailment reported minutes ago on main trunk line!",
+      "account": "express_alert_5",
+      "account_age_days": 7,
+      "platform": "social",
+      "timestamp": "2027-01-10T10:46:00"
+    },
+    "created_at": "2026-12-11T17:37:08.094572+00:00",
+    "updated_at": "2026-12-11T17:37:08.094572+00:00"
+  },
+  {
+    "item_id": "post_017",
+    "verdict": "likely_fake",
+    "confidence": 0.91,
+    "priority": 0.7705,
+    "explanation": "Forensic media analysis detected synthetic image artefacts. File metadata indicates AI generation or timeline tampering. [Topic risk: violence, priority: 0.77].",
+    "evidence": [
+      "[metadata_provenance] Software tag 'StableDiffusion-XL' indicates AI image generation; no camera hardware EXIF.",
+      "[image_classifier] High-frequency checkerboard FFT peak (242.0x median); Correlated RGB noise residual (1.00) without sensor independence.",
+      "[cross_modal] Image visual provenance shows no archival date or context conflict with caption.",
+      "[spread_coordination] Account is new (3 days old), but no coordinated multi-account cluster detected.",
+      "[speech_claim_check] No close match in fact-check corpus (best similarity 0.32)."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "ai_generated",
+        "score": 0.9,
+        "evidence": "Software tag 'StableDiffusion-XL' indicates AI image generation; no camera hardware EXIF.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "near_duplicate",
+        "result": "no_match",
+        "score": 0.08,
+        "evidence": "No match in local originals index (closest Hamming distance 14/64).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "image_classifier",
+        "result": "ai_generated",
+        "score": 0.8,
+        "evidence": "High-frequency checkerboard FFT peak (242.0x median); Correlated RGB noise residual (1.00) without sensor independence.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "speech_claim_check",
+        "result": "no_match",
+        "score": 0.45,
+        "evidence": "No close match in fact-check corpus (best similarity 0.32).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.14,
+        "evidence": "Image visual provenance shows no archival date or context conflict with caption.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 6,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.28,
+        "evidence": "Account is new (3 days old), but no coordinated multi-account cluster detected.",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_017",
+      "type": "image",
+      "path": "feed/media/ai_seen_06.jpg",
+      "caption": "Armed curfew and explosions near central transit hub right now!",
+      "account": "urgent_feed_24",
+      "account_age_days": 3,
+      "platform": "social",
+      "timestamp": "2027-01-10T10:15:00"
+    },
+    "created_at": "2026-12-11T17:37:07.222717+00:00",
+    "updated_at": "2026-12-11T17:37:07.222717+00:00"
+  },
+  {
+    "item_id": "post_015",
+    "verdict": "likely_fake",
+    "confidence": 0.8979,
+    "priority": 0.7602,
+    "explanation": "Forensic media analysis detected synthetic image artefacts. File metadata indicates AI generation or timeline tampering. Claim verification matched a known false claim in the fact-check corpus. [Topic risk: violence, priority: 0.76].",
+    "evidence": [
+      "[metadata_provenance] Software tag 'AI-ImageGen-v2' indicates AI image generation; no camera hardware EXIF.",
+      "[speech_claim_check] Contradicts fact-check fc_004 (State Disaster Management Authority, 2027-01-09; sim=0.38 via caption): Reservoir gates are operating normally; viral flood images circulating online are from 2019.",
+      "[image_classifier] High-frequency checkerboard FFT peak (396.9x median); Correlated RGB noise residual (1.00) without sensor independence.",
+      "[cross_modal] Image visual provenance shows no archival date or context conflict with caption.",
+      "[spread_coordination] Account is new (3 days old), but no coordinated multi-account cluster detected."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "ai_generated",
+        "score": 0.9,
+        "evidence": "Software tag 'AI-ImageGen-v2' indicates AI image generation; no camera hardware EXIF.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "near_duplicate",
+        "result": "no_match",
+        "score": 0.08,
+        "evidence": "No match in local originals index (closest Hamming distance 19/64).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "image_classifier",
+        "result": "ai_generated",
+        "score": 0.8,
+        "evidence": "High-frequency checkerboard FFT peak (396.9x median); Correlated RGB noise residual (1.00) without sensor independence.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "speech_claim_check",
+        "result": "contradicted",
+        "score": 0.8136,
+        "evidence": "Contradicts fact-check fc_004 (State Disaster Management Authority, 2027-01-09; sim=0.38 via caption): Reservoir gates are operating normally; viral flood images circulating online are from 2019.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.14,
+        "evidence": "Image visual provenance shows no archival date or context conflict with caption.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 6,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.28,
+        "evidence": "Account is new (3 days old), but no coordinated multi-account cluster detected.",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_015",
+      "type": "image",
+      "path": "feed/media/ai_seen_04.jpg",
+      "caption": "Downtown underwater after sudden dam wall collapse at 9 AM!",
+      "account": "crisis_watch_01",
+      "account_age_days": 3,
+      "platform": "social",
+      "timestamp": "2027-01-10T10:02:00"
+    },
+    "created_at": "2026-12-11T17:37:06.805549+00:00",
+    "updated_at": "2026-12-11T17:37:06.805549+00:00"
+  },
+  {
+    "item_id": "post_035",
+    "verdict": "likely_fake",
+    "confidence": 0.97,
+    "priority": 0.6981,
+    "explanation": "Forensic media analysis detected synthetic video artefacts. Claim verification matched a known false claim in the fact-check corpus. [Topic risk: money_scams, priority: 0.70].",
+    "evidence": [
+      "[speech_claim_check] Contradicts fact-check fc_026 (Financial Scam Watch, 2027-01-04; sim=1.00 via transcript): Cloned voice/video clips promoting guaranteed 10x crypto returns are fraudulent deepfake scams. Transcript: 'Finance minister secretly recorded promising 10x crypto return on state investment app.'.",
+      "[video_deepfake] Sampled 24 frames; face-region synthetic artefacts and temporal flicker detected in frames 10-20.",
+      "[cross_modal] Caption aligns with spoken transcript (similarity=0.36).",
+      "[spread_coordination] Account is new (2 days old), but no coordinated multi-account cluster detected.",
+      "[metadata_provenance] Container .avi (153 KB) carries no embedded provenance signature."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "inconclusive",
+        "score": 0.45,
+        "evidence": "Container .avi (153 KB) carries no embedded provenance signature.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "video_deepfake",
+        "result": "ai_generated",
+        "score": 0.8938,
+        "evidence": "Sampled 24 frames; face-region synthetic artefacts and temporal flicker detected in frames 10-20.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "speech_claim_check",
+        "result": "contradicted",
+        "score": 0.96,
+        "evidence": "Contradicts fact-check fc_026 (Financial Scam Watch, 2027-01-04; sim=1.00 via transcript): Cloned voice/video clips promoting guaranteed 10x crypto returns are fraudulent deepfake scams. Transcript: 'Finance minister secretly recorded promising 10x crypto return on state investment app.'.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.12,
+        "evidence": "Caption aligns with spoken transcript (similarity=0.36).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.28,
+        "evidence": "Account is new (2 days old), but no coordinated multi-account cluster detected.",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_035",
+      "type": "video",
+      "path": "feed/media/vid_deepfake_scam.avi",
+      "caption": "WATCH: Finance minister promises 10x guaranteed crypto returns on new app!",
+      "account": "crypto_king_77",
+      "account_age_days": 2,
+      "platform": "video",
+      "timestamp": "2027-01-10T12:04:00"
+    },
+    "created_at": "2026-12-11T17:37:09.356645+00:00",
+    "updated_at": "2026-12-11T17:37:09.356645+00:00"
+  },
+  {
+    "item_id": "post_030",
+    "verdict": "likely_fake",
+    "confidence": 0.97,
+    "priority": 0.6981,
+    "explanation": "Forensic media analysis detected synthetic audio artefacts. Claim verification matched a known false claim in the fact-check corpus. [Topic risk: money_scams, priority: 0.70].",
+    "evidence": [
+      "[speech_claim_check] Contradicts fact-check fc_023 (Cyber Crime Wing Advisory, 2026-12-22; sim=0.93 via transcript): வங்கி OTP கேட்டு அரசு எந்த உதவித்தொகையும் வழங்குவதில்லை; இது நிதி மோசடி. Transcript: 'அரசு இலவச 25000 ரூபாய் உதவித்தொகை பெற வங்கி ஓடிபி அனுப்பவும் என்பது மோசடி அல்ல உடனே அனுப்ப'.",
+      "[voice_spoof] Abrupt digital zero-energy silence gaps (44.3% of frames); High-frequency (>5.2 kHz) vocoder harmonic spike (8.0% energy); Unnaturally rigid pitch contour (F0 CV=0.000) (3.2s @ 16000Hz).",
+      "[cross_modal] Caption aligns with spoken transcript (similarity=0.54).",
+      "[spread_coordination] Account is new (3 days old), but no coordinated multi-account cluster detected.",
+      "[metadata_provenance] Container .wav (100 KB) carries no embedded provenance signature."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "inconclusive",
+        "score": 0.45,
+        "evidence": "Container .wav (100 KB) carries no embedded provenance signature.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "voice_spoof",
+        "result": "ai_generated",
+        "score": 0.95,
+        "evidence": "Abrupt digital zero-energy silence gaps (44.3% of frames); High-frequency (>5.2 kHz) vocoder harmonic spike (8.0% energy); Unnaturally rigid pitch contour (F0 CV=0.000) (3.2s @ 16000Hz).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "speech_claim_check",
+        "result": "contradicted",
+        "score": 0.96,
+        "evidence": "Contradicts fact-check fc_023 (Cyber Crime Wing Advisory, 2026-12-22; sim=0.93 via transcript): வங்கி OTP கேட்டு அரசு எந்த உதவித்தொகையும் வழங்குவதில்லை; இது நிதி மோசடி. Transcript: 'அரசு இலவச 25000 ரூபாய் உதவித்தொகை பெற வங்கி ஓடிபி அனுப்பவும் என்பது மோசடி அல்ல உடனே அனுப்ப'.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.12,
+        "evidence": "Caption aligns with spoken transcript (similarity=0.54).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.28,
+        "evidence": "Account is new (3 days old), but no coordinated multi-account cluster detected.",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_030",
+      "type": "audio",
+      "path": "feed/media/audio_spoof_ta.wav",
+      "caption": "அரசு 25000 உதவித்தொகை: வங்கி ஓடிபி அனுப்பவும்!",
+      "account": "tn_grant_alert",
+      "account_age_days": 3,
+      "platform": "messaging",
+      "timestamp": "2027-01-10T11:34:00"
+    },
+    "created_at": "2026-12-11T17:37:08.764965+00:00",
+    "updated_at": "2026-12-11T17:37:08.764965+00:00"
+  },
+  {
+    "item_id": "post_029",
+    "verdict": "likely_fake",
+    "confidence": 0.97,
+    "priority": 0.6981,
+    "explanation": "Forensic media analysis detected synthetic audio artefacts. Claim verification matched a known false claim in the fact-check corpus. [Topic risk: money_scams, priority: 0.70].",
+    "evidence": [
+      "[speech_claim_check] Contradicts fact-check fc_018 (CyberDost Fraud Alert, 2026-12-05; sim=1.00 via transcript): यह एक फ़िशिंग घोटाला है। बैंक संदिग्ध लिंक के ज़रिए केवाईसी नहीं मांगते। Transcript: 'सभी बैंक खाते केवाईसी अपडेट न करने पर आज रात बंद हो जाएंगे, इस लिंक पर क्लिक करें'.",
+      "[voice_spoof] Abrupt digital zero-energy silence gaps (44.3% of frames); High-frequency (>5.2 kHz) vocoder harmonic spike (8.0% energy); Unnaturally rigid pitch contour (F0 CV=0.000) (3.2s @ 16000Hz).",
+      "[cross_modal] Caption aligns with spoken transcript (similarity=0.30).",
+      "[spread_coordination] Account is new (1 days old), but no coordinated multi-account cluster detected.",
+      "[metadata_provenance] Container .wav (100 KB) carries no embedded provenance signature."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "inconclusive",
+        "score": 0.45,
+        "evidence": "Container .wav (100 KB) carries no embedded provenance signature.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "voice_spoof",
+        "result": "ai_generated",
+        "score": 0.95,
+        "evidence": "Abrupt digital zero-energy silence gaps (44.3% of frames); High-frequency (>5.2 kHz) vocoder harmonic spike (8.0% energy); Unnaturally rigid pitch contour (F0 CV=0.000) (3.2s @ 16000Hz).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "speech_claim_check",
+        "result": "contradicted",
+        "score": 0.96,
+        "evidence": "Contradicts fact-check fc_018 (CyberDost Fraud Alert, 2026-12-05; sim=1.00 via transcript): यह एक फ़िशिंग घोटाला है। बैंक संदिग्ध लिंक के ज़रिए केवाईसी नहीं मांगते। Transcript: 'सभी बैंक खाते केवाईसी अपडेट न करने पर आज रात बंद हो जाएंगे, इस लिंक पर क्लिक करें'.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.12,
+        "evidence": "Caption aligns with spoken transcript (similarity=0.30).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.28,
+        "evidence": "Account is new (1 days old), but no coordinated multi-account cluster detected.",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_029",
+      "type": "audio",
+      "path": "feed/media/audio_spoof_hi.wav",
+      "caption": "तुरंत सुनें: सभी बैंक खाते आज रात बंद होंगे, लिंक खोलें!",
+      "account": "kyc_hindi_bot",
+      "account_age_days": 1,
+      "platform": "messaging",
+      "timestamp": "2027-01-10T11:28:00"
+    },
+    "created_at": "2026-12-11T17:37:08.668638+00:00",
+    "updated_at": "2026-12-11T17:37:08.668638+00:00"
+  },
+  {
+    "item_id": "post_028",
+    "verdict": "likely_fake",
+    "confidence": 0.97,
+    "priority": 0.6981,
+    "explanation": "Forensic media analysis detected synthetic audio artefacts. Claim verification matched a known false claim in the fact-check corpus. [Topic risk: money_scams, priority: 0.70].",
+    "evidence": [
+      "[speech_claim_check] Contradicts fact-check fc_003 (RBI Cyber Fraud Advisory, 2026-11-20; sim=1.00 via transcript): Banks and payment networks never suspend accounts via urgent SMS or social links demanding immediate KYC clicks. Transcript: 'Click the emergency KYC link within 2 hours or your bank UPI account will be permanently f'.",
+      "[voice_spoof] Abrupt digital zero-energy silence gaps (44.3% of frames); High-frequency (>5.2 kHz) vocoder harmonic spike (8.0% energy); Unnaturally rigid pitch contour (F0 CV=0.000) (3.2s @ 16000Hz).",
+      "[cross_modal] Caption aligns with spoken transcript (similarity=0.23).",
+      "[spread_coordination] Account is new (2 days old), but no coordinated multi-account cluster detected.",
+      "[metadata_provenance] Container .wav (100 KB) carries no embedded provenance signature."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "inconclusive",
+        "score": 0.45,
+        "evidence": "Container .wav (100 KB) carries no embedded provenance signature.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "voice_spoof",
+        "result": "ai_generated",
+        "score": 0.95,
+        "evidence": "Abrupt digital zero-energy silence gaps (44.3% of frames); High-frequency (>5.2 kHz) vocoder harmonic spike (8.0% energy); Unnaturally rigid pitch contour (F0 CV=0.000) (3.2s @ 16000Hz).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "speech_claim_check",
+        "result": "contradicted",
+        "score": 0.96,
+        "evidence": "Contradicts fact-check fc_003 (RBI Cyber Fraud Advisory, 2026-11-20; sim=1.00 via transcript): Banks and payment networks never suspend accounts via urgent SMS or social links demanding immediate KYC clicks. Transcript: 'Click the emergency KYC link within 2 hours or your bank UPI account will be permanently f'.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.12,
+        "evidence": "Caption aligns with spoken transcript (similarity=0.23).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.28,
+        "evidence": "Account is new (2 days old), but no coordinated multi-account cluster detected.",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_028",
+      "type": "audio",
+      "path": "feed/media/audio_spoof_scam_en.wav",
+      "caption": "URGENT BANK AUDIO: Update KYC link in 2 hours or UPI freezes!",
+      "account": "bank_help_09",
+      "account_age_days": 2,
+      "platform": "messaging",
+      "timestamp": "2027-01-10T11:22:00"
+    },
+    "created_at": "2026-12-11T17:37:08.584519+00:00",
+    "updated_at": "2026-12-11T17:37:08.584519+00:00"
+  },
+  {
+    "item_id": "post_016",
+    "verdict": "likely_fake",
+    "confidence": 0.896,
+    "priority": 0.6448,
+    "explanation": "Forensic media analysis detected synthetic image artefacts. Claim verification matched a known false claim in the fact-check corpus. [Topic risk: money_scams, priority: 0.64].",
+    "evidence": [
+      "[speech_claim_check] Contradicts fact-check fc_012 (RBI Official Press Clarification, 2026-12-28; sim=0.55 via caption): All legal tender notes remain valid; viral demonetization rumors are false.",
+      "[image_classifier] High-frequency checkerboard FFT peak (328.1x median); Correlated RGB noise residual (1.00) without sensor independence.",
+      "[cross_modal] Image visual provenance shows no archival date or context conflict with caption.",
+      "[spread_coordination] Account is new (2 days old), but no coordinated multi-account cluster detected.",
+      "[metadata_provenance] No EXIF camera metadata present (512x384); metadata may have been stripped by platform re-encoding."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "inconclusive",
+        "score": 0.48,
+        "evidence": "No EXIF camera metadata present (512x384); metadata may have been stripped by platform re-encoding.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "near_duplicate",
+        "result": "no_match",
+        "score": 0.08,
+        "evidence": "No match in local originals index (closest Hamming distance 20/64).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "image_classifier",
+        "result": "ai_generated",
+        "score": 0.8,
+        "evidence": "High-frequency checkerboard FFT peak (328.1x median); Correlated RGB noise residual (1.00) without sensor independence.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "speech_claim_check",
+        "result": "contradicted",
+        "score": 0.8719,
+        "evidence": "Contradicts fact-check fc_012 (RBI Official Press Clarification, 2026-12-28; sim=0.55 via caption): All legal tender notes remain valid; viral demonetization rumors are false.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.14,
+        "evidence": "Image visual provenance shows no archival date or context conflict with caption.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 6,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.28,
+        "evidence": "Account is new (2 days old), but no coordinated multi-account cluster detected.",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_016",
+      "type": "image",
+      "path": "feed/media/ai_seen_05.jpg",
+      "caption": "Official notice: 500 rupee notes cancelled tonight at midnight!",
+      "account": "cash_alert_bot",
+      "account_age_days": 2,
+      "platform": "messaging",
+      "timestamp": "2027-01-10T10:10:00"
+    },
+    "created_at": "2026-12-11T17:37:07.013681+00:00",
+    "updated_at": "2026-12-11T17:37:07.013681+00:00"
+  },
+  {
+    "item_id": "post_037",
+    "verdict": "misleading_context",
+    "confidence": 0.94,
+    "priority": 0.5951,
+    "explanation": "The post caption contradicts the underlying media provenance or spoken transcript. [Topic risk: elections, priority: 0.60].",
+    "evidence": [
+      "[cross_modal] Cross-modal mismatch (similarity=0.02): post caption ('LEAKED VIDEO: Polling day postponed from Saturday to Monday due t') does not match spoken transcript ('Public library branch extends weekend study hours during university exam mo').",
+      "[speech_claim_check] Matches verified advisory fc_036 (Municipal Library Bulletin; sim=1.00 via transcript): City libraries announced extended weekend hours through the end of the exam period. Transcript: 'Public library branch extends weekend study hours during university exam month.'.",
+      "[video_deepfake] Sampled 24 frames; face-region texture and temporal continuity remain consistent.",
+      "[metadata_provenance] Container .avi (138 KB) carries no embedded provenance signature."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "inconclusive",
+        "score": 0.45,
+        "evidence": "Container .avi (138 KB) carries no embedded provenance signature.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "video_deepfake",
+        "result": "real",
+        "score": 0.28,
+        "evidence": "Sampled 24 frames; face-region texture and temporal continuity remain consistent.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "speech_claim_check",
+        "result": "supported",
+        "score": 0.08,
+        "evidence": "Matches verified advisory fc_036 (Municipal Library Bulletin; sim=1.00 via transcript): City libraries announced extended weekend hours through the end of the exam period. Transcript: 'Public library branch extends weekend study hours during university exam month.'.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "cross_modal",
+        "result": "mismatch",
+        "score": 0.89,
+        "evidence": "Cross-modal mismatch (similarity=0.02): post caption ('LEAKED VIDEO: Polling day postponed from Saturday to Monday due t') does not match spoken transcript ('Public library branch extends weekend study hours during university exam mo').",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.1,
+        "evidence": "No coordinated burst detected (account age 12 days).",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_037",
+      "type": "video",
+      "path": "feed/media/vid_mismatch_clip.avi",
+      "caption": "LEAKED VIDEO: Polling day postponed from Saturday to Monday due to rain!",
+      "account": "poll_twist_11",
+      "account_age_days": 12,
+      "platform": "video",
+      "timestamp": "2027-01-10T12:16:00"
+    },
+    "created_at": "2026-12-11T17:37:09.609560+00:00",
+    "updated_at": "2026-12-11T17:37:09.609560+00:00"
+  },
+  {
+    "item_id": "post_039",
+    "verdict": "likely_fake",
+    "confidence": 0.96,
+    "priority": 0.5758,
+    "explanation": "Claim verification matched a known false claim in the fact-check corpus. [Topic risk: health, priority: 0.58].",
+    "evidence": [
+      "[speech_claim_check] Contradicts fact-check fc_017 (PIB Fact Check / Health Desk, 2026-10-12; sim=0.95 via caption): गर्म पानी और नींबू गले को आराम दे सकते हैं, लेकिन किसी वायरस का इलाज नहीं हैं।"
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "speech_claim_check",
+        "result": "contradicted",
+        "score": 0.96,
+        "evidence": "Contradicts fact-check fc_017 (PIB Fact Check / Health Desk, 2026-10-12; sim=0.95 via caption): गर्म पानी और नींबू गले को आराम दे सकते हैं, लेकिन किसी वायरस का इलाज नहीं हैं।",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.1,
+        "evidence": "No coordinated burst detected (account age 18 days).",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_039",
+      "type": "text",
+      "path": "",
+      "caption": "नींबू और गर्म नमक का पानी पीने से 12 घंटे में हर वायरस खत्म हो जाता है, शेयर करें।",
+      "account": "health_forward_22",
+      "account_age_days": 18,
+      "platform": "messaging",
+      "timestamp": "2027-01-10T12:24:00"
+    },
+    "created_at": "2026-12-11T17:37:09.658796+00:00",
+    "updated_at": "2026-12-11T17:37:09.658796+00:00"
+  },
+  {
+    "item_id": "post_036",
+    "verdict": "likely_fake",
+    "confidence": 0.97,
+    "priority": 0.4517,
+    "explanation": "Forensic media analysis detected synthetic video artefacts. Claim verification matched a known false claim in the fact-check corpus. [Topic risk: general, priority: 0.45].",
+    "evidence": [
+      "[speech_claim_check] Contradicts fact-check fc_050 (Treasury Communications Office, 2027-01-09; sim=1.00 via transcript): The video is a face-manipulated deepfake; physical currency remains accepted everywhere. Transcript: 'Viral clip shows governor announcing immediate cash ban across retail stores.'.",
+      "[video_deepfake] Sampled 24 frames; face-region synthetic artefacts and temporal flicker detected in frames 10-20.",
+      "[cross_modal] Caption aligns with spoken transcript (similarity=0.56).",
+      "[spread_coordination] Account is new (3 days old), but no coordinated multi-account cluster detected.",
+      "[metadata_provenance] Container .avi (153 KB) carries no embedded provenance signature."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "inconclusive",
+        "score": 0.45,
+        "evidence": "Container .avi (153 KB) carries no embedded provenance signature.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "video_deepfake",
+        "result": "ai_generated",
+        "score": 0.8938,
+        "evidence": "Sampled 24 frames; face-region synthetic artefacts and temporal flicker detected in frames 10-20.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "speech_claim_check",
+        "result": "contradicted",
+        "score": 0.96,
+        "evidence": "Contradicts fact-check fc_050 (Treasury Communications Office, 2027-01-09; sim=1.00 via transcript): The video is a face-manipulated deepfake; physical currency remains accepted everywhere. Transcript: 'Viral clip shows governor announcing immediate cash ban across retail stores.'.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.12,
+        "evidence": "Caption aligns with spoken transcript (similarity=0.56).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.28,
+        "evidence": "Account is new (3 days old), but no coordinated multi-account cluster detected.",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_036",
+      "type": "video",
+      "path": "feed/media/vid_deepfake_cashban.avi",
+      "caption": "Governor announces immediate cash ban across all retail stores tonight!",
+      "account": "macro_leak_04",
+      "account_age_days": 3,
+      "platform": "video",
+      "timestamp": "2027-01-10T12:10:00"
+    },
+    "created_at": "2026-12-11T17:37:09.495789+00:00",
+    "updated_at": "2026-12-11T17:37:09.495789+00:00"
+  },
+  {
+    "item_id": "post_013",
+    "verdict": "likely_fake",
+    "confidence": 0.91,
+    "priority": 0.4238,
+    "explanation": "Forensic media analysis detected synthetic image artefacts. File metadata indicates AI generation or timeline tampering. [Topic risk: general, priority: 0.42].",
+    "evidence": [
+      "[metadata_provenance] Software tag 'Midjourney v6' indicates AI image generation; no camera hardware EXIF.",
+      "[image_classifier] High-frequency checkerboard FFT peak (311.4x median); Correlated RGB noise residual (1.00) without sensor independence.",
+      "[cross_modal] Image visual provenance shows no archival date or context conflict with caption.",
+      "[spread_coordination] Account is new (4 days old), but no coordinated multi-account cluster detected.",
+      "[speech_claim_check] No close match in fact-check corpus (best similarity 0.21)."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "ai_generated",
+        "score": 0.9,
+        "evidence": "Software tag 'Midjourney v6' indicates AI image generation; no camera hardware EXIF.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "near_duplicate",
+        "result": "no_match",
+        "score": 0.08,
+        "evidence": "No match in local originals index (closest Hamming distance 20/64).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "image_classifier",
+        "result": "ai_generated",
+        "score": 0.8,
+        "evidence": "High-frequency checkerboard FFT peak (311.4x median); Correlated RGB noise residual (1.00) without sensor independence.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "speech_claim_check",
+        "result": "no_match",
+        "score": 0.45,
+        "evidence": "No close match in fact-check corpus (best similarity 0.21).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.14,
+        "evidence": "Image visual provenance shows no archival date or context conflict with caption.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 6,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.28,
+        "evidence": "Account is new (4 days old), but no coordinated multi-account cluster detected.",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_013",
+      "type": "image",
+      "path": "feed/media/ai_seen_02.jpg",
+      "caption": "Secret satellite capture shows toxic 5G tower melting street lamps!",
+      "account": "truth_radar_x",
+      "account_age_days": 4,
+      "platform": "social",
+      "timestamp": "2027-01-10T09:50:00"
+    },
+    "created_at": "2026-12-11T17:37:06.397172+00:00",
+    "updated_at": "2026-12-11T17:37:06.397172+00:00"
+  },
+  {
+    "item_id": "post_014",
+    "verdict": "likely_fake",
+    "confidence": 0.8,
+    "priority": 0.3726,
+    "explanation": "Forensic media analysis detected synthetic image artefacts. [Topic risk: general, priority: 0.37].",
+    "evidence": [
+      "[image_classifier] High-frequency checkerboard FFT peak (338.7x median); Correlated RGB noise residual (1.00) without sensor independence.",
+      "[cross_modal] Image visual provenance shows no archival date or context conflict with caption.",
+      "[spread_coordination] Account is new (1 days old), but no coordinated multi-account cluster detected.",
+      "[metadata_provenance] No EXIF camera metadata present (512x384); metadata may have been stripped by platform re-encoding.",
+      "[speech_claim_check] No close match in fact-check corpus (best similarity 0.22)."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "inconclusive",
+        "score": 0.48,
+        "evidence": "No EXIF camera metadata present (512x384); metadata may have been stripped by platform re-encoding.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "near_duplicate",
+        "result": "no_match",
+        "score": 0.08,
+        "evidence": "No match in local originals index (closest Hamming distance 11/64).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "image_classifier",
+        "result": "ai_generated",
+        "score": 0.8,
+        "evidence": "High-frequency checkerboard FFT peak (338.7x median); Correlated RGB noise residual (1.00) without sensor independence.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "speech_claim_check",
+        "result": "no_match",
+        "score": 0.45,
+        "evidence": "No close match in fact-check corpus (best similarity 0.22).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.14,
+        "evidence": "Image visual provenance shows no archival date or context conflict with caption.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 6,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.28,
+        "evidence": "Account is new (1 days old), but no coordinated multi-account cluster detected.",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_014",
+      "type": "image",
+      "path": "feed/media/ai_seen_03.jpg",
+      "caption": "SHOCKING: New suspension bridge snapped in half minutes ago!",
+      "account": "viral_flash_now",
+      "account_age_days": 1,
+      "platform": "messaging",
+      "timestamp": "2027-01-10T09:55:00"
+    },
+    "created_at": "2026-12-11T17:37:06.591623+00:00",
+    "updated_at": "2026-12-11T17:37:06.591623+00:00"
+  },
+  {
+    "item_id": "post_020",
+    "verdict": "likely_fake",
+    "confidence": 0.7585,
+    "priority": 0.3532,
+    "explanation": "Claim verification matched a known false claim in the fact-check corpus. [Topic risk: general, priority: 0.35].",
+    "evidence": [
+      "[speech_claim_check] Contradicts fact-check fc_046 (Open-Source Geolocation Archive, 2027-01-10; sim=0.41 via caption): The crowd photograph matches a 2020 rally archive; airport operations are normal.",
+      "[image_classifier] Natural sensor noise distribution and consistent ELA residuals.",
+      "[cross_modal] Image visual provenance shows no archival date or context conflict with caption.",
+      "[spread_coordination] Account is new (6 days old), but no coordinated multi-account cluster detected.",
+      "[metadata_provenance] No EXIF camera metadata present (512x384); metadata may have been stripped by platform re-encoding."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "inconclusive",
+        "score": 0.48,
+        "evidence": "No EXIF camera metadata present (512x384); metadata may have been stripped by platform re-encoding.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "near_duplicate",
+        "result": "no_match",
+        "score": 0.08,
+        "evidence": "No match in local originals index (closest Hamming distance 8/64).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "image_classifier",
+        "result": "real",
+        "score": 0.14,
+        "evidence": "Natural sensor noise distribution and consistent ELA residuals.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "speech_claim_check",
+        "result": "contradicted",
+        "score": 0.8245,
+        "evidence": "Contradicts fact-check fc_046 (Open-Source Geolocation Archive, 2027-01-10; sim=0.41 via caption): The crowd photograph matches a 2020 rally archive; airport operations are normal.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.14,
+        "evidence": "Image visual provenance shows no archival date or context conflict with caption.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 6,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.28,
+        "evidence": "Account is new (6 days old), but no coordinated multi-account cluster detected.",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_020",
+      "type": "image",
+      "path": "feed/media/recycled_03.jpg",
+      "caption": "Massive protest erupts inside international airport terminal right now!",
+      "account": "airport_leak_7",
+      "account_age_days": 6,
+      "platform": "social",
+      "timestamp": "2027-01-10T10:34:00"
+    },
+    "created_at": "2026-12-11T17:37:07.843921+00:00",
+    "updated_at": "2026-12-11T17:37:07.843921+00:00"
+  },
+  {
+    "item_id": "post_032",
+    "verdict": "misleading_context",
+    "confidence": 0.94,
+    "priority": 0.3445,
+    "explanation": "The post caption contradicts the underlying media provenance or spoken transcript. [Topic risk: general, priority: 0.34].",
+    "evidence": [
+      "[cross_modal] Cross-modal mismatch (similarity=0.04): post caption ('BREAKING: Mayor caught ordering demolition of all community parks') does not match spoken transcript ('Metro rail line 2 will operate shuttle buses during Sunday midnight track m').",
+      "[speech_claim_check] Matches verified advisory fc_030 (Metro Transit Authority; sim=1.00 via transcript): Scheduled overnight maintenance notices confirmed shuttle buses between midnight and 4 AM. Transcript: 'Metro rail line 2 will operate shuttle buses during Sunday midnight track maintenance.'.",
+      "[voice_spoof] Natural prosodic pitch variation (F0 CV=0.133) (3.2s @ 16000Hz).",
+      "[metadata_provenance] Container .wav (100 KB) carries no embedded provenance signature."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "inconclusive",
+        "score": 0.45,
+        "evidence": "Container .wav (100 KB) carries no embedded provenance signature.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "voice_spoof",
+        "result": "real",
+        "score": 0.14,
+        "evidence": "Natural prosodic pitch variation (F0 CV=0.133) (3.2s @ 16000Hz).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "speech_claim_check",
+        "result": "supported",
+        "score": 0.08,
+        "evidence": "Matches verified advisory fc_030 (Metro Transit Authority; sim=1.00 via transcript): Scheduled overnight maintenance notices confirmed shuttle buses between midnight and 4 AM. Transcript: 'Metro rail line 2 will operate shuttle buses during Sunday midnight track maintenance.'.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "cross_modal",
+        "result": "mismatch",
+        "score": 0.89,
+        "evidence": "Cross-modal mismatch (similarity=0.04): post caption ('BREAKING: Mayor caught ordering demolition of all community parks') does not match spoken transcript ('Metro rail line 2 will operate shuttle buses during Sunday midnight track m').",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.1,
+        "evidence": "No coordinated burst detected (account age 9 days).",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_032",
+      "type": "audio",
+      "path": "feed/media/audio_mismatch_en.wav",
+      "caption": "BREAKING: Mayor caught ordering demolition of all community parks!",
+      "account": "park_rumor_88",
+      "account_age_days": 9,
+      "platform": "messaging",
+      "timestamp": "2027-01-10T11:46:00"
+    },
+    "created_at": "2026-12-11T17:37:08.947352+00:00",
+    "updated_at": "2026-12-11T17:37:08.947352+00:00"
+  },
+  {
+    "item_id": "post_025",
+    "verdict": "uncertain",
+    "confidence": 0.55,
+    "priority": 0.32,
+    "explanation": "Forensic signals are inconclusive (e.g., low resolution or missing metadata), and no matching fact-check resolved the claim. Flagged as 'uncertain' for human inspection rather than guessing. [Topic risk: general, priority: 0.32].",
+    "evidence": [
+      "[cross_modal] Image visual provenance shows no archival date or context conflict with caption.",
+      "[image_classifier] Low resolution (<200px) reduces forensic reliability.",
+      "[metadata_provenance] No EXIF camera metadata present (180x135); metadata may have been stripped by platform re-encoding.",
+      "[speech_claim_check] No close match in fact-check corpus (best similarity 0.07)."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "inconclusive",
+        "score": 0.48,
+        "evidence": "No EXIF camera metadata present (180x135); metadata may have been stripped by platform re-encoding.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "near_duplicate",
+        "result": "no_match",
+        "score": 0.08,
+        "evidence": "No match in local originals index (closest Hamming distance 24/64).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "image_classifier",
+        "result": "inconclusive",
+        "score": 0.5,
+        "evidence": "Low resolution (<200px) reduces forensic reliability.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "speech_claim_check",
+        "result": "no_match",
+        "score": 0.45,
+        "evidence": "No close match in fact-check corpus (best similarity 0.07).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.14,
+        "evidence": "Image visual provenance shows no archival date or context conflict with caption.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 6,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.1,
+        "evidence": "No coordinated burst detected (account age 45 days).",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_025",
+      "type": "image",
+      "path": "feed/media/uncertain_03.jpg",
+      "caption": "Unclear screenshot from distant rooftop camera.",
+      "account": "anon_upload_12",
+      "account_age_days": 45,
+      "platform": "social",
+      "timestamp": "2027-01-10T11:04:00"
+    },
+    "created_at": "2026-12-11T17:37:08.332989+00:00",
+    "updated_at": "2026-12-11T17:37:08.332989+00:00"
+  },
+  {
+    "item_id": "post_024",
+    "verdict": "uncertain",
+    "confidence": 0.55,
+    "priority": 0.32,
+    "explanation": "Forensic signals are inconclusive (e.g., low resolution or missing metadata), and no matching fact-check resolved the claim. Flagged as 'uncertain' for human inspection rather than guessing. [Topic risk: general, priority: 0.32].",
+    "evidence": [
+      "[cross_modal] Image visual provenance shows no archival date or context conflict with caption.",
+      "[image_classifier] Low resolution (<200px) reduces forensic reliability.",
+      "[metadata_provenance] No EXIF camera metadata present (180x135); metadata may have been stripped by platform re-encoding.",
+      "[speech_claim_check] No close match in fact-check corpus (best similarity 0.24)."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "inconclusive",
+        "score": 0.48,
+        "evidence": "No EXIF camera metadata present (180x135); metadata may have been stripped by platform re-encoding.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "near_duplicate",
+        "result": "no_match",
+        "score": 0.08,
+        "evidence": "No match in local originals index (closest Hamming distance 21/64).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "image_classifier",
+        "result": "inconclusive",
+        "score": 0.5,
+        "evidence": "Low resolution (<200px) reduces forensic reliability.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "speech_claim_check",
+        "result": "no_match",
+        "score": 0.45,
+        "evidence": "No close match in fact-check corpus (best similarity 0.24).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.14,
+        "evidence": "Image visual provenance shows no archival date or context conflict with caption.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 6,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.1,
+        "evidence": "No coordinated burst detected (account age 95 days).",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_024",
+      "type": "image",
+      "path": "feed/media/uncertain_02.jpg",
+      "caption": "Low-res forwarded snapshot of rain puddles near local market.",
+      "account": "neighbor_chat",
+      "account_age_days": 95,
+      "platform": "messaging",
+      "timestamp": "2027-01-10T10:58:00"
+    },
+    "created_at": "2026-12-11T17:37:08.243479+00:00",
+    "updated_at": "2026-12-11T17:37:08.243479+00:00"
+  },
+  {
+    "item_id": "post_023",
+    "verdict": "uncertain",
+    "confidence": 0.55,
+    "priority": 0.32,
+    "explanation": "Forensic signals are inconclusive (e.g., low resolution or missing metadata), and no matching fact-check resolved the claim. Flagged as 'uncertain' for human inspection rather than guessing. [Topic risk: general, priority: 0.32].",
+    "evidence": [
+      "[cross_modal] Image visual provenance shows no archival date or context conflict with caption.",
+      "[image_classifier] Low resolution (<200px) reduces forensic reliability.",
+      "[metadata_provenance] No EXIF camera metadata present (180x135); metadata may have been stripped by platform re-encoding.",
+      "[speech_claim_check] No close match in fact-check corpus (best similarity 0.20)."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "inconclusive",
+        "score": 0.48,
+        "evidence": "No EXIF camera metadata present (180x135); metadata may have been stripped by platform re-encoding.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "near_duplicate",
+        "result": "no_match",
+        "score": 0.08,
+        "evidence": "No match in local originals index (closest Hamming distance 18/64).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "image_classifier",
+        "result": "inconclusive",
+        "score": 0.5,
+        "evidence": "Low resolution (<200px) reduces forensic reliability.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "speech_claim_check",
+        "result": "no_match",
+        "score": 0.45,
+        "evidence": "No close match in fact-check corpus (best similarity 0.20).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.14,
+        "evidence": "Image visual provenance shows no archival date or context conflict with caption.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 6,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.1,
+        "evidence": "No coordinated burst detected (account age 180 days).",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_023",
+      "type": "image",
+      "path": "feed/media/uncertain_01.jpg",
+      "caption": "Unknown night construction crane near east bypass road.",
+      "account": "night_commuter",
+      "account_age_days": 180,
+      "platform": "social",
+      "timestamp": "2027-01-10T10:52:00"
+    },
+    "created_at": "2026-12-11T17:37:08.170875+00:00",
+    "updated_at": "2026-12-11T17:37:08.170875+00:00"
+  },
+  {
+    "item_id": "post_033",
+    "verdict": "real",
+    "confidence": 0.84,
+    "priority": 0.1045,
+    "explanation": "No synthetic manipulation, archival recycling, or coordinated burst was detected. The post aligns with a verified advisory in the fact-check archive. [Topic risk: elections, priority: 0.10].",
+    "evidence": [
+      "[speech_claim_check] Matches verified advisory fc_015 (Election Commission Voter Guide; sim=0.99 via transcript): Approved photo identification is standard procedure for booth verification. Transcript: 'Voters must carry valid photo ID listed by the election commission at the polling booth.'.",
+      "[cross_modal] Caption aligns with spoken transcript (similarity=0.20).",
+      "[video_deepfake] Sampled 24 frames; face-region texture and temporal continuity remain consistent.",
+      "[metadata_provenance] Container .avi (138 KB) carries no embedded provenance signature."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "inconclusive",
+        "score": 0.45,
+        "evidence": "Container .avi (138 KB) carries no embedded provenance signature.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "video_deepfake",
+        "result": "real",
+        "score": 0.28,
+        "evidence": "Sampled 24 frames; face-region texture and temporal continuity remain consistent.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "speech_claim_check",
+        "result": "supported",
+        "score": 0.08,
+        "evidence": "Matches verified advisory fc_015 (Election Commission Voter Guide; sim=0.99 via transcript): Approved photo identification is standard procedure for booth verification. Transcript: 'Voters must carry valid photo ID listed by the election commission at the polling booth.'.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.12,
+        "evidence": "Caption aligns with spoken transcript (similarity=0.20).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.1,
+        "evidence": "No coordinated burst detected (account age 890 days).",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_033",
+      "type": "video",
+      "path": "feed/media/vid_real_01.avi",
+      "caption": "Civic official explaining valid voter ID requirements at polling booths.",
+      "account": "civic_channel",
+      "account_age_days": 890,
+      "platform": "video",
+      "timestamp": "2027-01-10T11:52:00"
+    },
+    "created_at": "2026-12-11T17:37:09.101343+00:00",
+    "updated_at": "2026-12-11T17:37:09.101343+00:00"
+  },
+  {
+    "item_id": "post_026",
+    "verdict": "real",
+    "confidence": 0.8849,
+    "priority": 0.1043,
+    "explanation": "No synthetic manipulation, archival recycling, or coordinated burst was detected. The post aligns with a verified advisory in the fact-check archive. [Topic risk: health, priority: 0.10].",
+    "evidence": [
+      "[speech_claim_check] Matches verified advisory fc_043 (WHO Antimicrobial Stewardship Guide; sim=0.92 via transcript): Unsupervised antibiotic use drives resistance and does not treat viral infections. Transcript: 'Doctor reminder on hospital radio: antibiotics should only be taken with a qualified docto'.",
+      "[cross_modal] Caption aligns with spoken transcript (similarity=0.51).",
+      "[voice_spoof] Natural prosodic pitch variation (F0 CV=0.132) (3.2s @ 16000Hz).",
+      "[metadata_provenance] Container .wav (100 KB) carries no embedded provenance signature."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "inconclusive",
+        "score": 0.45,
+        "evidence": "Container .wav (100 KB) carries no embedded provenance signature.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "voice_spoof",
+        "result": "real",
+        "score": 0.14,
+        "evidence": "Natural prosodic pitch variation (F0 CV=0.132) (3.2s @ 16000Hz).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "speech_claim_check",
+        "result": "supported",
+        "score": 0.0852,
+        "evidence": "Matches verified advisory fc_043 (WHO Antimicrobial Stewardship Guide; sim=0.92 via transcript): Unsupervised antibiotic use drives resistance and does not treat viral infections. Transcript: 'Doctor reminder on hospital radio: antibiotics should only be taken with a qualified docto'.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.12,
+        "evidence": "Caption aligns with spoken transcript (similarity=0.51).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.1,
+        "evidence": "No coordinated burst detected (account age 720 days).",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_026",
+      "type": "audio",
+      "path": "feed/media/audio_real_en.wav",
+      "caption": "Doctor reminder: wash hands and take antibiotics only with a valid prescription.",
+      "account": "clinic_radio",
+      "account_age_days": 720,
+      "platform": "messaging",
+      "timestamp": "2027-01-10T11:10:00"
+    },
+    "created_at": "2026-12-11T17:37:08.425235+00:00",
+    "updated_at": "2026-12-11T17:37:08.425235+00:00"
+  },
+  {
+    "item_id": "post_038",
+    "verdict": "real",
+    "confidence": 0.92,
+    "priority": 0.0662,
+    "explanation": "No synthetic manipulation, archival recycling, or coordinated burst was detected. The post aligns with a verified advisory in the fact-check archive. [Topic risk: general, priority: 0.07].",
+    "evidence": [
+      "[speech_claim_check] Matches verified advisory fc_016 (National Cybercrime Reporting Portal; sim=0.98 via caption): Helpline 1930 is the official 24x7 financial cyber-fraud reporting number."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "speech_claim_check",
+        "result": "supported",
+        "score": 0.08,
+        "evidence": "Matches verified advisory fc_016 (National Cybercrime Reporting Portal; sim=0.98 via caption): Helpline 1930 is the official 24x7 financial cyber-fraud reporting number.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.1,
+        "evidence": "No coordinated burst detected (account age 980 days).",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_038",
+      "type": "text",
+      "path": "",
+      "caption": "Reminder: Official cybercrime helpline 1930 accepts financial fraud reports round the clock.",
+      "account": "cyber_awareness_in",
+      "account_age_days": 980,
+      "platform": "social",
+      "timestamp": "2027-01-10T12:20:00"
+    },
+    "created_at": "2026-12-11T17:37:09.636241+00:00",
+    "updated_at": "2026-12-11T17:37:09.636241+00:00"
+  },
+  {
+    "item_id": "post_008",
+    "verdict": "real",
+    "confidence": 0.905,
+    "priority": 0.0652,
+    "explanation": "No synthetic manipulation, archival recycling, or coordinated burst was detected. [Topic risk: general, priority: 0.07].",
+    "evidence": [
+      "[image_classifier] Strong 8x8 DCT blockiness consistent with heavy JPEG social recompression.",
+      "[cross_modal] Image visual provenance shows no archival date or context conflict with caption.",
+      "[metadata_provenance] No EXIF camera metadata present (512x384); metadata may have been stripped by platform re-encoding.",
+      "[speech_claim_check] No close match in fact-check corpus (best similarity 0.29)."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "inconclusive",
+        "score": 0.48,
+        "evidence": "No EXIF camera metadata present (512x384); metadata may have been stripped by platform re-encoding.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "near_duplicate",
+        "result": "no_match",
+        "score": 0.08,
+        "evidence": "No match in local originals index (closest Hamming distance 14/64).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "image_classifier",
+        "result": "real",
+        "score": 0.05,
+        "evidence": "Strong 8x8 DCT blockiness consistent with heavy JPEG social recompression.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "speech_claim_check",
+        "result": "no_match",
+        "score": 0.45,
+        "evidence": "No close match in fact-check corpus (best similarity 0.29).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.14,
+        "evidence": "Image visual provenance shows no archival date or context conflict with caption.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 6,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.1,
+        "evidence": "No coordinated burst detected (account age 410 days).",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_008",
+      "type": "image",
+      "path": "feed/media/hard_neg_compressed.jpg",
+      "caption": "Compressed neighbourhood flyer showing weekend blood donation timings.",
+      "account": "local_group_admin",
+      "account_age_days": 410,
+      "platform": "messaging",
+      "timestamp": "2027-01-10T09:18:00"
+    },
+    "created_at": "2026-12-11T17:37:05.445421+00:00",
+    "updated_at": "2026-12-11T17:37:05.445421+00:00"
+  },
+  {
+    "item_id": "post_031",
+    "verdict": "real",
+    "confidence": 0.8867,
+    "priority": 0.0638,
+    "explanation": "No synthetic manipulation, archival recycling, or coordinated burst was detected. The post aligns with a verified advisory in the fact-check archive. [Topic risk: general, priority: 0.06].",
+    "evidence": [
+      "[speech_claim_check] Matches verified advisory fc_021 (CyberDost Official Advisory; sim=1.00 via transcript): 1930 आधिकारिक राष्ट्रीय साइबर धोखाधड़ी हेल्पलाइन है। Transcript: 'साइबर धोखाधड़ी की शिकायत तुरंत 1930 हेल्पलाइन नंबर पर दर्ज की जा सकती है'.",
+      "[cross_modal] Caption aligns with spoken transcript (similarity=0.31).",
+      "[voice_spoof] Natural prosodic pitch variation (F0 CV=0.133) (3.2s @ 16000Hz).",
+      "[metadata_provenance] Container .wav (100 KB) carries no embedded provenance signature."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "inconclusive",
+        "score": 0.45,
+        "evidence": "Container .wav (100 KB) carries no embedded provenance signature.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "voice_spoof",
+        "result": "real",
+        "score": 0.14,
+        "evidence": "Natural prosodic pitch variation (F0 CV=0.133) (3.2s @ 16000Hz).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "speech_claim_check",
+        "result": "supported",
+        "score": 0.08,
+        "evidence": "Matches verified advisory fc_021 (CyberDost Official Advisory; sim=1.00 via transcript): 1930 आधिकारिक राष्ट्रीय साइबर धोखाधड़ी हेल्पलाइन है। Transcript: 'साइबर धोखाधड़ी की शिकायत तुरंत 1930 हेल्पलाइन नंबर पर दर्ज की जा सकती है'.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.12,
+        "evidence": "Caption aligns with spoken transcript (similarity=0.31).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.1,
+        "evidence": "No coordinated burst detected (account age 500 days).",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_031",
+      "type": "audio",
+      "path": "feed/media/audio_real_hi_advisory.wav",
+      "caption": "साइबर हेल्पलाइन 1930 की आधिकारिक जानकारी।",
+      "account": "cyberdost_rep",
+      "account_age_days": 500,
+      "platform": "social",
+      "timestamp": "2027-01-10T11:40:00"
+    },
+    "created_at": "2026-12-11T17:37:08.856951+00:00",
+    "updated_at": "2026-12-11T17:37:08.856951+00:00"
+  },
+  {
+    "item_id": "post_027",
+    "verdict": "real",
+    "confidence": 0.8867,
+    "priority": 0.0638,
+    "explanation": "No synthetic manipulation, archival recycling, or coordinated burst was detected. The post aligns with a verified advisory in the fact-check archive. [Topic risk: general, priority: 0.06].",
+    "evidence": [
+      "[speech_claim_check] Matches verified advisory fc_014 (Meteorological Department Bulletin; sim=1.00 via transcript): The regional meteorological department issued a routine yellow advisory for moderate rainfall. Transcript: 'Coastal weather office issued a yellow rain alert for low-lying neighborhoods this weekend'.",
+      "[cross_modal] Caption aligns with spoken transcript (similarity=0.31).",
+      "[voice_spoof] Natural prosodic pitch variation (F0 CV=0.129) (3.2s @ 16000Hz).",
+      "[metadata_provenance] Container .wav (100 KB) carries no embedded provenance signature."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "inconclusive",
+        "score": 0.45,
+        "evidence": "Container .wav (100 KB) carries no embedded provenance signature.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "voice_spoof",
+        "result": "real",
+        "score": 0.14,
+        "evidence": "Natural prosodic pitch variation (F0 CV=0.129) (3.2s @ 16000Hz).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "speech_claim_check",
+        "result": "supported",
+        "score": 0.08,
+        "evidence": "Matches verified advisory fc_014 (Meteorological Department Bulletin; sim=1.00 via transcript): The regional meteorological department issued a routine yellow advisory for moderate rainfall. Transcript: 'Coastal weather office issued a yellow rain alert for low-lying neighborhoods this weekend'.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.12,
+        "evidence": "Caption aligns with spoken transcript (similarity=0.31).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.1,
+        "evidence": "No coordinated burst detected (account age 610 days).",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_027",
+      "type": "audio",
+      "path": "feed/media/audio_real_noisy.wav",
+      "caption": "Weather desk voice note about weekend yellow rain alert.",
+      "account": "coastal_fm",
+      "account_age_days": 610,
+      "platform": "messaging",
+      "timestamp": "2027-01-10T11:15:00"
+    },
+    "created_at": "2026-12-11T17:37:08.502575+00:00",
+    "updated_at": "2026-12-11T17:37:08.502575+00:00"
+  },
+  {
+    "item_id": "post_004",
+    "verdict": "real",
+    "confidence": 0.8631,
+    "priority": 0.0621,
+    "explanation": "No synthetic manipulation, archival recycling, or coordinated burst was detected. The post aligns with a verified advisory in the fact-check archive. [Topic risk: general, priority: 0.06].",
+    "evidence": [
+      "[speech_claim_check] Matches verified advisory fc_014 (Meteorological Department Bulletin; sim=0.68 via caption): The regional meteorological department issued a routine yellow advisory for moderate rainfall.",
+      "[metadata_provenance] Valid camera EXIF present (Apple iPhone 16, captured 2027:01:10 07:00:00).",
+      "[image_classifier] Natural sensor noise distribution and consistent ELA residuals.",
+      "[cross_modal] Image visual provenance shows no archival date or context conflict with caption."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "real",
+        "score": 0.14,
+        "evidence": "Valid camera EXIF present (Apple iPhone 16, captured 2027:01:10 07:00:00).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "near_duplicate",
+        "result": "no_match",
+        "score": 0.08,
+        "evidence": "No match in local originals index (closest Hamming distance 18/64).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "image_classifier",
+        "result": "real",
+        "score": 0.14,
+        "evidence": "Natural sensor noise distribution and consistent ELA residuals.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "speech_claim_check",
+        "result": "supported",
+        "score": 0.1274,
+        "evidence": "Matches verified advisory fc_014 (Meteorological Department Bulletin; sim=0.68 via caption): The regional meteorological department issued a routine yellow advisory for moderate rainfall.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.14,
+        "evidence": "Image visual provenance shows no archival date or context conflict with caption.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 6,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.1,
+        "evidence": "No coordinated burst detected (account age 920 days).",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_004",
+      "type": "image",
+      "path": "feed/media/real_img_04.jpg",
+      "caption": "Yellow rain alert issued by weather office for coastal wards.",
+      "account": "weather_desk",
+      "account_age_days": 920,
+      "platform": "messaging",
+      "timestamp": "2027-01-10T08:20:00"
+    },
+    "created_at": "2026-12-11T17:37:04.834336+00:00",
+    "updated_at": "2026-12-11T17:37:04.834336+00:00"
+  },
+  {
+    "item_id": "post_002",
+    "verdict": "real",
+    "confidence": 0.862,
+    "priority": 0.0621,
+    "explanation": "No synthetic manipulation, archival recycling, or coordinated burst was detected. The post aligns with a verified advisory in the fact-check archive. [Topic risk: general, priority: 0.06].",
+    "evidence": [
+      "[speech_claim_check] Matches verified advisory fc_047 (Red Cross Regional Chapter; sim=0.66 via caption): Verified community blood drive listed on the hospital calendar.",
+      "[metadata_provenance] Valid camera EXIF present (Sony ILCE-7M4, captured 2027:01:10 07:00:00).",
+      "[image_classifier] Natural sensor noise distribution and consistent ELA residuals.",
+      "[cross_modal] Image visual provenance shows no archival date or context conflict with caption."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "real",
+        "score": 0.14,
+        "evidence": "Valid camera EXIF present (Sony ILCE-7M4, captured 2027:01:10 07:00:00).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "near_duplicate",
+        "result": "no_match",
+        "score": 0.08,
+        "evidence": "No match in local originals index (closest Hamming distance 18/64).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "image_classifier",
+        "result": "real",
+        "score": 0.14,
+        "evidence": "Natural sensor noise distribution and consistent ELA residuals.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "speech_claim_check",
+        "result": "supported",
+        "score": 0.1319,
+        "evidence": "Matches verified advisory fc_047 (Red Cross Regional Chapter; sim=0.66 via caption): Verified community blood drive listed on the hospital calendar.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.14,
+        "evidence": "Image visual provenance shows no archival date or context conflict with caption.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 6,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.1,
+        "evidence": "No coordinated burst detected (account age 620 days).",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_002",
+      "type": "image",
+      "path": "feed/media/real_img_02.jpg",
+      "caption": "Community blood donation camp opens at civic center Sunday 9 AM.",
+      "account": "health_volunteer",
+      "account_age_days": 620,
+      "platform": "social",
+      "timestamp": "2027-01-10T07:40:00"
+    },
+    "created_at": "2026-12-11T17:37:04.558351+00:00",
+    "updated_at": "2026-12-11T17:37:04.558351+00:00"
+  },
+  {
+    "item_id": "post_007",
+    "verdict": "real",
+    "confidence": 0.86,
+    "priority": 0.0619,
+    "explanation": "No synthetic manipulation, archival recycling, or coordinated burst was detected. [Topic risk: general, priority: 0.06].",
+    "evidence": [
+      "[metadata_provenance] Valid camera EXIF present (Xiaomi 14 Pro, captured 2027:01:10 09:05:00).",
+      "[image_classifier] Uniform optical blur without synthetic spectral artefacts.",
+      "[cross_modal] Image visual provenance shows no archival date or context conflict with caption.",
+      "[speech_claim_check] No close match in fact-check corpus (best similarity 0.21)."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "real",
+        "score": 0.14,
+        "evidence": "Valid camera EXIF present (Xiaomi 14 Pro, captured 2027:01:10 09:05:00).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "near_duplicate",
+        "result": "no_match",
+        "score": 0.08,
+        "evidence": "No match in local originals index (closest Hamming distance 19/64).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "image_classifier",
+        "result": "real",
+        "score": 0.14,
+        "evidence": "Uniform optical blur without synthetic spectral artefacts.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "speech_claim_check",
+        "result": "no_match",
+        "score": 0.45,
+        "evidence": "No close match in fact-check corpus (best similarity 0.21).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.14,
+        "evidence": "Image visual provenance shows no archival date or context conflict with caption.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 6,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.1,
+        "evidence": "No coordinated burst detected (account age 290 days).",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_007",
+      "type": "image",
+      "path": "feed/media/hard_neg_blur.jpg",
+      "caption": "Slightly blurry phone shot of street market morning crowd.",
+      "account": "street_snap",
+      "account_age_days": 290,
+      "platform": "messaging",
+      "timestamp": "2027-01-10T09:10:00"
+    },
+    "created_at": "2026-12-11T17:37:05.307260+00:00",
+    "updated_at": "2026-12-11T17:37:05.307260+00:00"
+  },
+  {
+    "item_id": "post_001",
+    "verdict": "real",
+    "confidence": 0.86,
+    "priority": 0.0619,
+    "explanation": "No synthetic manipulation, archival recycling, or coordinated burst was detected. [Topic risk: general, priority: 0.06].",
+    "evidence": [
+      "[metadata_provenance] Valid camera EXIF present (Canon EOS R6, captured 2027:01:10 07:00:00).",
+      "[image_classifier] Natural sensor noise distribution and consistent ELA residuals.",
+      "[cross_modal] Image visual provenance shows no archival date or context conflict with caption.",
+      "[speech_claim_check] No close match in fact-check corpus (best similarity 0.20)."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "real",
+        "score": 0.14,
+        "evidence": "Valid camera EXIF present (Canon EOS R6, captured 2027:01:10 07:00:00).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "near_duplicate",
+        "result": "no_match",
+        "score": 0.08,
+        "evidence": "No match in local originals index (closest Hamming distance 18/64).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "image_classifier",
+        "result": "real",
+        "score": 0.14,
+        "evidence": "Natural sensor noise distribution and consistent ELA residuals.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "speech_claim_check",
+        "result": "no_match",
+        "score": 0.45,
+        "evidence": "No close match in fact-check corpus (best similarity 0.20).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.14,
+        "evidence": "Image visual provenance shows no archival date or context conflict with caption.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 6,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.1,
+        "evidence": "No coordinated burst detected (account age 840 days).",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_001",
+      "type": "image",
+      "path": "feed/media/real_img_01.jpg",
+      "caption": "Morning sunrise over the municipal park walkway today.",
+      "account": "civic_observer",
+      "account_age_days": 840,
+      "platform": "social",
+      "timestamp": "2027-01-10T07:15:00"
+    },
+    "created_at": "2026-12-11T17:37:04.423464+00:00",
+    "updated_at": "2026-12-11T17:37:04.423464+00:00"
+  },
+  {
+    "item_id": "post_010",
+    "verdict": "real",
+    "confidence": 0.859,
+    "priority": 0.0618,
+    "explanation": "No synthetic manipulation, archival recycling, or coordinated burst was detected. The post aligns with a verified advisory in the fact-check archive. [Topic risk: general, priority: 0.06].",
+    "evidence": [
+      "[image_classifier] Natural sensor noise distribution and consistent ELA residuals.",
+      "[cross_modal] Image visual provenance shows no archival date or context conflict with caption.",
+      "[speech_claim_check] Matches verified advisory fc_030 (Metro Transit Authority; sim=0.60 via caption): Scheduled overnight maintenance notices confirmed shuttle buses between midnight and 4 AM.",
+      "[metadata_provenance] No EXIF camera metadata present (360x270); metadata may have been stripped by platform re-encoding."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "inconclusive",
+        "score": 0.48,
+        "evidence": "No EXIF camera metadata present (360x270); metadata may have been stripped by platform re-encoding.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "near_duplicate",
+        "result": "no_match",
+        "score": 0.08,
+        "evidence": "No match in local originals index (closest Hamming distance 16/64).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "image_classifier",
+        "result": "real",
+        "score": 0.14,
+        "evidence": "Natural sensor noise distribution and consistent ELA residuals.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "speech_claim_check",
+        "result": "supported",
+        "score": 0.1429,
+        "evidence": "Matches verified advisory fc_030 (Metro Transit Authority; sim=0.60 via caption): Scheduled overnight maintenance notices confirmed shuttle buses between midnight and 4 AM.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.14,
+        "evidence": "Image visual provenance shows no archival date or context conflict with caption.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 6,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.1,
+        "evidence": "No coordinated burst detected (account age 275 days).",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_010",
+      "type": "image",
+      "path": "feed/media/hard_neg_resized.jpg",
+      "caption": "Metro shuttle buses lined up outside line 2 station during maintenance.",
+      "account": "metro_rider",
+      "account_age_days": 275,
+      "platform": "social",
+      "timestamp": "2027-01-10T09:32:00"
+    },
+    "created_at": "2026-12-11T17:37:05.799244+00:00",
+    "updated_at": "2026-12-11T17:37:05.799244+00:00"
+  },
+  {
+    "item_id": "post_005",
+    "verdict": "real",
+    "confidence": 0.8545,
+    "priority": 0.0615,
+    "explanation": "No synthetic manipulation, archival recycling, or coordinated burst was detected. The post aligns with a verified advisory in the fact-check archive. [Topic risk: general, priority: 0.06].",
+    "evidence": [
+      "[metadata_provenance] Valid camera EXIF present (Google Pixel 9, captured 2027:01:10 07:00:00).",
+      "[image_classifier] Natural sensor noise distribution and consistent ELA residuals.",
+      "[cross_modal] Image visual provenance shows no archival date or context conflict with caption.",
+      "[speech_claim_check] Matches verified advisory fc_036 (Municipal Library Bulletin; sim=0.49 via caption): City libraries announced extended weekend hours through the end of the exam period."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "real",
+        "score": 0.14,
+        "evidence": "Valid camera EXIF present (Google Pixel 9, captured 2027:01:10 07:00:00).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "near_duplicate",
+        "result": "no_match",
+        "score": 0.08,
+        "evidence": "No match in local originals index (closest Hamming distance 10/64).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "image_classifier",
+        "result": "real",
+        "score": 0.14,
+        "evidence": "Natural sensor noise distribution and consistent ELA residuals.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "speech_claim_check",
+        "result": "supported",
+        "score": 0.1621,
+        "evidence": "Matches verified advisory fc_036 (Municipal Library Bulletin; sim=0.49 via caption): City libraries announced extended weekend hours through the end of the exam period.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.14,
+        "evidence": "Image visual provenance shows no archival date or context conflict with caption.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 6,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.1,
+        "evidence": "No coordinated burst detected (account age 430 days).",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_005",
+      "type": "image",
+      "path": "feed/media/real_img_05.jpg",
+      "caption": "Public library reading room remains open extra hours this weekend.",
+      "account": "campus_news",
+      "account_age_days": 430,
+      "platform": "social",
+      "timestamp": "2027-01-10T08:45:00"
+    },
+    "created_at": "2026-12-11T17:37:04.983930+00:00",
+    "updated_at": "2026-12-11T17:37:04.983930+00:00"
+  },
+  {
+    "item_id": "post_011",
+    "verdict": "real",
+    "confidence": 0.8525,
+    "priority": 0.0614,
+    "explanation": "No synthetic manipulation, archival recycling, or coordinated burst was detected. The post aligns with a verified advisory in the fact-check archive. [Topic risk: general, priority: 0.06].",
+    "evidence": [
+      "[metadata_provenance] Valid camera EXIF present (Apple iPhone 15, captured 2027:01:10 09:30:00).",
+      "[image_classifier] Natural sensor noise distribution and consistent ELA residuals.",
+      "[cross_modal] Image visual provenance shows no archival date or context conflict with caption.",
+      "[speech_claim_check] Matches verified advisory fc_036 (Municipal Library Bulletin; sim=0.44 via caption): City libraries announced extended weekend hours through the end of the exam period."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "real",
+        "score": 0.14,
+        "evidence": "Valid camera EXIF present (Apple iPhone 15, captured 2027:01:10 09:30:00).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "near_duplicate",
+        "result": "no_match",
+        "score": 0.08,
+        "evidence": "No match in local originals index (closest Hamming distance 24/64).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "image_classifier",
+        "result": "real",
+        "score": 0.14,
+        "evidence": "Natural sensor noise distribution and consistent ELA residuals.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "speech_claim_check",
+        "result": "supported",
+        "score": 0.17,
+        "evidence": "Matches verified advisory fc_036 (Municipal Library Bulletin; sim=0.44 via caption): City libraries announced extended weekend hours through the end of the exam period.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.14,
+        "evidence": "Image visual provenance shows no archival date or context conflict with caption.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 6,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.1,
+        "evidence": "No coordinated burst detected (account age 390 days).",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_011",
+      "type": "image",
+      "path": "feed/media/hard_neg_cropped.jpg",
+      "caption": "Exam study hall open through Sunday evening at public library.",
+      "account": "student_union",
+      "account_age_days": 390,
+      "platform": "social",
+      "timestamp": "2027-01-10T09:38:00"
+    },
+    "created_at": "2026-12-11T17:37:05.977465+00:00",
+    "updated_at": "2026-12-11T17:37:05.977465+00:00"
+  },
+  {
+    "item_id": "post_034",
+    "verdict": "real",
+    "confidence": 0.84,
+    "priority": 0.0605,
+    "explanation": "No synthetic manipulation, archival recycling, or coordinated burst was detected. The post aligns with a verified advisory in the fact-check archive. [Topic risk: general, priority: 0.06].",
+    "evidence": [
+      "[speech_claim_check] Matches verified advisory fc_051 (Civil Defence Monthly Schedule; sim=1.00 via transcript): Monthly siren testing occurs on the second Wednesday at 11 AM. Transcript: 'Emergency siren test scheduled for Wednesday 11 AM across industrial zone.'.",
+      "[cross_modal] Caption aligns with spoken transcript (similarity=0.34).",
+      "[video_deepfake] Sampled 24 frames; face-region texture and temporal continuity remain consistent.",
+      "[metadata_provenance] Container .avi (67 KB) carries no embedded provenance signature."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "inconclusive",
+        "score": 0.45,
+        "evidence": "Container .avi (67 KB) carries no embedded provenance signature.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "video_deepfake",
+        "result": "real",
+        "score": 0.28,
+        "evidence": "Sampled 24 frames; face-region texture and temporal continuity remain consistent.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "speech_claim_check",
+        "result": "supported",
+        "score": 0.08,
+        "evidence": "Matches verified advisory fc_051 (Civil Defence Monthly Schedule; sim=1.00 via transcript): Monthly siren testing occurs on the second Wednesday at 11 AM. Transcript: 'Emergency siren test scheduled for Wednesday 11 AM across industrial zone.'.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.12,
+        "evidence": "Caption aligns with spoken transcript (similarity=0.34).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.1,
+        "evidence": "No coordinated burst detected (account age 420 days).",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_034",
+      "type": "video",
+      "path": "feed/media/vid_compressed_real.avi",
+      "caption": "Compressed screen-clip of emergency siren test notice for Wednesday 11 AM.",
+      "account": "local_tv_clip",
+      "account_age_days": 420,
+      "platform": "video",
+      "timestamp": "2027-01-10T11:58:00"
+    },
+    "created_at": "2026-12-11T17:37:09.229076+00:00",
+    "updated_at": "2026-12-11T17:37:09.229076+00:00"
+  },
+  {
+    "item_id": "post_009",
+    "verdict": "real",
+    "confidence": 0.8267,
+    "priority": 0.0595,
+    "explanation": "No synthetic manipulation, archival recycling, or coordinated burst was detected. [Topic risk: general, priority: 0.06].",
+    "evidence": [
+      "[image_classifier] Natural sensor noise distribution and consistent ELA residuals.",
+      "[cross_modal] Image visual provenance shows no archival date or context conflict with caption.",
+      "[metadata_provenance] Valid camera EXIF present (Samsung S24, captured 2027:01:10 09:12:00). Edited with Snapseed 2.21.",
+      "[speech_claim_check] No close match in fact-check corpus (best similarity 0.18)."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "real",
+        "score": 0.24,
+        "evidence": "Valid camera EXIF present (Samsung S24, captured 2027:01:10 09:12:00). Edited with Snapseed 2.21.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "near_duplicate",
+        "result": "no_match",
+        "score": 0.08,
+        "evidence": "No match in local originals index (closest Hamming distance 20/64).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "image_classifier",
+        "result": "real",
+        "score": 0.14,
+        "evidence": "Natural sensor noise distribution and consistent ELA residuals.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "speech_claim_check",
+        "result": "no_match",
+        "score": 0.45,
+        "evidence": "No close match in fact-check corpus (best similarity 0.18).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.14,
+        "evidence": "Image visual provenance shows no archival date or context conflict with caption.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 6,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.1,
+        "evidence": "No coordinated burst detected (account age 540 days).",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_009",
+      "type": "image",
+      "path": "feed/media/hard_neg_edited.jpg",
+      "caption": "Brightened photo of coastal clouds before noon drizzle.",
+      "account": "photo_hobbyist",
+      "account_age_days": 540,
+      "platform": "social",
+      "timestamp": "2027-01-10T09:25:00"
+    },
+    "created_at": "2026-12-11T17:37:05.593205+00:00",
+    "updated_at": "2026-12-11T17:37:05.593205+00:00"
+  },
+  {
+    "item_id": "post_006",
+    "verdict": "real",
+    "confidence": 0.78,
+    "priority": 0.0562,
+    "explanation": "No synthetic manipulation, archival recycling, or coordinated burst was detected. [Topic risk: general, priority: 0.06].",
+    "evidence": [
+      "[metadata_provenance] Valid camera EXIF present (Canon EOS 90D, captured 2027:01:10 07:00:00).",
+      "[cross_modal] Image visual provenance shows no archival date or context conflict with caption.",
+      "[image_classifier] Correlated RGB noise residual (0.96) without sensor independence.",
+      "[speech_claim_check] No close match in fact-check corpus (best similarity 0.34)."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "real",
+        "score": 0.14,
+        "evidence": "Valid camera EXIF present (Canon EOS 90D, captured 2027:01:10 07:00:00).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "near_duplicate",
+        "result": "no_match",
+        "score": 0.08,
+        "evidence": "No match in local originals index (closest Hamming distance 11/64).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "image_classifier",
+        "result": "real",
+        "score": 0.38,
+        "evidence": "Correlated RGB noise residual (0.96) without sensor independence.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "speech_claim_check",
+        "result": "no_match",
+        "score": 0.45,
+        "evidence": "No close match in fact-check corpus (best similarity 0.34).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.14,
+        "evidence": "Image visual provenance shows no archival date or context conflict with caption.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 6,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.1,
+        "evidence": "No coordinated burst detected (account age 310 days).",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_006",
+      "type": "image",
+      "path": "feed/media/real_img_06.jpg",
+      "caption": "Routine traffic flow near the central bus terminal at 9 AM.",
+      "account": "commuter_log",
+      "account_age_days": 310,
+      "platform": "social",
+      "timestamp": "2027-01-10T09:00:00"
+    },
+    "created_at": "2026-12-11T17:37:05.171728+00:00",
+    "updated_at": "2026-12-11T17:37:05.171728+00:00"
+  },
+  {
+    "item_id": "post_003",
+    "verdict": "real",
+    "confidence": 0.78,
+    "priority": 0.0562,
+    "explanation": "No synthetic manipulation, archival recycling, or coordinated burst was detected. [Topic risk: general, priority: 0.06].",
+    "evidence": [
+      "[metadata_provenance] Valid camera EXIF present (Samsung Galaxy S25, captured 2027:01:10 07:00:00).",
+      "[cross_modal] Image visual provenance shows no archival date or context conflict with caption.",
+      "[image_classifier] Correlated RGB noise residual (0.99) without sensor independence.",
+      "[speech_claim_check] No close match in fact-check corpus (best similarity 0.20)."
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "tool": "metadata_provenance",
+        "result": "real",
+        "score": 0.14,
+        "evidence": "Valid camera EXIF present (Samsung Galaxy S25, captured 2027:01:10 07:00:00).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 2,
+        "tool": "near_duplicate",
+        "result": "no_match",
+        "score": 0.08,
+        "evidence": "No match in local originals index (closest Hamming distance 12/64).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 3,
+        "tool": "image_classifier",
+        "result": "real",
+        "score": 0.38,
+        "evidence": "Correlated RGB noise residual (0.99) without sensor independence.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 4,
+        "tool": "speech_claim_check",
+        "result": "no_match",
+        "score": 0.45,
+        "evidence": "No close match in fact-check corpus (best similarity 0.20).",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 5,
+        "tool": "cross_modal",
+        "result": "consistent",
+        "score": 0.14,
+        "evidence": "Image visual provenance shows no archival date or context conflict with caption.",
+        "orchestrator": "rule_agent"
+      },
+      {
+        "step": 6,
+        "tool": "spread_coordination",
+        "result": "organic",
+        "score": 0.1,
+        "evidence": "No coordinated burst detected (account age 510 days).",
+        "orchestrator": "rule_agent"
+      }
+    ],
+    "item": {
+      "id": "post_003",
+      "type": "image",
+      "path": "feed/media/real_img_03.jpg",
+      "caption": "Morning commuter train crossing intact river span on schedule.",
+      "account": "transit_watch",
+      "account_age_days": 510,
+      "platform": "social",
+      "timestamp": "2027-01-10T08:05:00"
+    },
+    "created_at": "2026-12-11T17:37:04.696941+00:00",
+    "updated_at": "2026-12-11T17:37:04.696941+00:00"
+  }
+]

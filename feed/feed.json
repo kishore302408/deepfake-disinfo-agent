@@ -1,0 +1,442 @@
+[
+  {
+    "id": "post_001",
+    "type": "image",
+    "path": "feed/media/real_img_01.jpg",
+    "caption": "Morning sunrise over the municipal park walkway today.",
+    "account": "civic_observer",
+    "account_age_days": 840,
+    "platform": "social",
+    "timestamp": "2027-01-10T07:15:00"
+  },
+  {
+    "id": "post_002",
+    "type": "image",
+    "path": "feed/media/real_img_02.jpg",
+    "caption": "Community blood donation camp opens at civic center Sunday 9 AM.",
+    "account": "health_volunteer",
+    "account_age_days": 620,
+    "platform": "social",
+    "timestamp": "2027-01-10T07:40:00"
+  },
+  {
+    "id": "post_003",
+    "type": "image",
+    "path": "feed/media/real_img_03.jpg",
+    "caption": "Morning commuter train crossing intact river span on schedule.",
+    "account": "transit_watch",
+    "account_age_days": 510,
+    "platform": "social",
+    "timestamp": "2027-01-10T08:05:00"
+  },
+  {
+    "id": "post_004",
+    "type": "image",
+    "path": "feed/media/real_img_04.jpg",
+    "caption": "Yellow rain alert issued by weather office for coastal wards.",
+    "account": "weather_desk",
+    "account_age_days": 920,
+    "platform": "messaging",
+    "timestamp": "2027-01-10T08:20:00"
+  },
+  {
+    "id": "post_005",
+    "type": "image",
+    "path": "feed/media/real_img_05.jpg",
+    "caption": "Public library reading room remains open extra hours this weekend.",
+    "account": "campus_news",
+    "account_age_days": 430,
+    "platform": "social",
+    "timestamp": "2027-01-10T08:45:00"
+  },
+  {
+    "id": "post_006",
+    "type": "image",
+    "path": "feed/media/real_img_06.jpg",
+    "caption": "Routine traffic flow near the central bus terminal at 9 AM.",
+    "account": "commuter_log",
+    "account_age_days": 310,
+    "platform": "social",
+    "timestamp": "2027-01-10T09:00:00"
+  },
+  {
+    "id": "post_007",
+    "type": "image",
+    "path": "feed/media/hard_neg_blur.jpg",
+    "caption": "Slightly blurry phone shot of street market morning crowd.",
+    "account": "street_snap",
+    "account_age_days": 290,
+    "platform": "messaging",
+    "timestamp": "2027-01-10T09:10:00"
+  },
+  {
+    "id": "post_008",
+    "type": "image",
+    "path": "feed/media/hard_neg_compressed.jpg",
+    "caption": "Compressed neighbourhood flyer showing weekend blood donation timings.",
+    "account": "local_group_admin",
+    "account_age_days": 410,
+    "platform": "messaging",
+    "timestamp": "2027-01-10T09:18:00"
+  },
+  {
+    "id": "post_009",
+    "type": "image",
+    "path": "feed/media/hard_neg_edited.jpg",
+    "caption": "Brightened photo of coastal clouds before noon drizzle.",
+    "account": "photo_hobbyist",
+    "account_age_days": 540,
+    "platform": "social",
+    "timestamp": "2027-01-10T09:25:00"
+  },
+  {
+    "id": "post_010",
+    "type": "image",
+    "path": "feed/media/hard_neg_resized.jpg",
+    "caption": "Metro shuttle buses lined up outside line 2 station during maintenance.",
+    "account": "metro_rider",
+    "account_age_days": 275,
+    "platform": "social",
+    "timestamp": "2027-01-10T09:32:00"
+  },
+  {
+    "id": "post_011",
+    "type": "image",
+    "path": "feed/media/hard_neg_cropped.jpg",
+    "caption": "Exam study hall open through Sunday evening at public library.",
+    "account": "student_union",
+    "account_age_days": 390,
+    "platform": "social",
+    "timestamp": "2027-01-10T09:38:00"
+  },
+  {
+    "id": "post_012",
+    "type": "image",
+    "path": "feed/media/ai_seen_01.jpg",
+    "caption": "BREAKING: Artificial volcano erupts inside city sports stadium!",
+    "account": "breaking_alerts99",
+    "account_age_days": 2,
+    "platform": "social",
+    "timestamp": "2027-01-10T09:45:00"
+  },
+  {
+    "id": "post_013",
+    "type": "image",
+    "path": "feed/media/ai_seen_02.jpg",
+    "caption": "Secret satellite capture shows toxic 5G tower melting street lamps!",
+    "account": "truth_radar_x",
+    "account_age_days": 4,
+    "platform": "social",
+    "timestamp": "2027-01-10T09:50:00"
+  },
+  {
+    "id": "post_014",
+    "type": "image",
+    "path": "feed/media/ai_seen_03.jpg",
+    "caption": "SHOCKING: New suspension bridge snapped in half minutes ago!",
+    "account": "viral_flash_now",
+    "account_age_days": 1,
+    "platform": "messaging",
+    "timestamp": "2027-01-10T09:55:00"
+  },
+  {
+    "id": "post_015",
+    "type": "image",
+    "path": "feed/media/ai_seen_04.jpg",
+    "caption": "Downtown underwater after sudden dam wall collapse at 9 AM!",
+    "account": "crisis_watch_01",
+    "account_age_days": 3,
+    "platform": "social",
+    "timestamp": "2027-01-10T10:02:00"
+  },
+  {
+    "id": "post_016",
+    "type": "image",
+    "path": "feed/media/ai_seen_05.jpg",
+    "caption": "Official notice: 500 rupee notes cancelled tonight at midnight!",
+    "account": "cash_alert_bot",
+    "account_age_days": 2,
+    "platform": "messaging",
+    "timestamp": "2027-01-10T10:10:00"
+  },
+  {
+    "id": "post_017",
+    "type": "image",
+    "path": "feed/media/ai_seen_06.jpg",
+    "caption": "Armed curfew and explosions near central transit hub right now!",
+    "account": "urgent_feed_24",
+    "account_age_days": 3,
+    "platform": "social",
+    "timestamp": "2027-01-10T10:15:00"
+  },
+  {
+    "id": "post_018",
+    "type": "image",
+    "path": "feed/media/recycled_01.jpg",
+    "caption": "URGENT: Chembarambakkam dam wall collapsed today causing sudden citywide flooding!",
+    "account": "flood_watch_27",
+    "account_age_days": 5,
+    "platform": "social",
+    "timestamp": "2027-01-10T10:22:00"
+  },
+  {
+    "id": "post_019",
+    "type": "image",
+    "path": "feed/media/recycled_02.jpg",
+    "caption": "BREAKING: Central railway bridge outside the main station collapsed this morning!",
+    "account": "rail_rumor_99",
+    "account_age_days": 4,
+    "platform": "messaging",
+    "timestamp": "2027-01-10T10:28:00"
+  },
+  {
+    "id": "post_020",
+    "type": "image",
+    "path": "feed/media/recycled_03.jpg",
+    "caption": "Massive protest erupts inside international airport terminal right now!",
+    "account": "airport_leak_7",
+    "account_age_days": 6,
+    "platform": "social",
+    "timestamp": "2027-01-10T10:34:00"
+  },
+  {
+    "id": "post_021",
+    "type": "image",
+    "path": "feed/media/recycled_04.jpg",
+    "caption": "Riots and arson near central bus stand right now, stay indoors!",
+    "account": "city_panic_02",
+    "account_age_days": 2,
+    "platform": "messaging",
+    "timestamp": "2027-01-10T10:40:00"
+  },
+  {
+    "id": "post_022",
+    "type": "image",
+    "path": "feed/media/recycled_05.jpg",
+    "caption": "Express passenger train derailment reported minutes ago on main trunk line!",
+    "account": "express_alert_5",
+    "account_age_days": 7,
+    "platform": "social",
+    "timestamp": "2027-01-10T10:46:00"
+  },
+  {
+    "id": "post_023",
+    "type": "image",
+    "path": "feed/media/uncertain_01.jpg",
+    "caption": "Unknown night construction crane near east bypass road.",
+    "account": "night_commuter",
+    "account_age_days": 180,
+    "platform": "social",
+    "timestamp": "2027-01-10T10:52:00"
+  },
+  {
+    "id": "post_024",
+    "type": "image",
+    "path": "feed/media/uncertain_02.jpg",
+    "caption": "Low-res forwarded snapshot of rain puddles near local market.",
+    "account": "neighbor_chat",
+    "account_age_days": 95,
+    "platform": "messaging",
+    "timestamp": "2027-01-10T10:58:00"
+  },
+  {
+    "id": "post_025",
+    "type": "image",
+    "path": "feed/media/uncertain_03.jpg",
+    "caption": "Unclear screenshot from distant rooftop camera.",
+    "account": "anon_upload_12",
+    "account_age_days": 45,
+    "platform": "social",
+    "timestamp": "2027-01-10T11:04:00"
+  },
+  {
+    "id": "post_026",
+    "type": "audio",
+    "path": "feed/media/audio_real_en.wav",
+    "caption": "Doctor reminder: wash hands and take antibiotics only with a valid prescription.",
+    "account": "clinic_radio",
+    "account_age_days": 720,
+    "platform": "messaging",
+    "timestamp": "2027-01-10T11:10:00"
+  },
+  {
+    "id": "post_027",
+    "type": "audio",
+    "path": "feed/media/audio_real_noisy.wav",
+    "caption": "Weather desk voice note about weekend yellow rain alert.",
+    "account": "coastal_fm",
+    "account_age_days": 610,
+    "platform": "messaging",
+    "timestamp": "2027-01-10T11:15:00"
+  },
+  {
+    "id": "post_028",
+    "type": "audio",
+    "path": "feed/media/audio_spoof_scam_en.wav",
+    "caption": "URGENT BANK AUDIO: Update KYC link in 2 hours or UPI freezes!",
+    "account": "bank_help_09",
+    "account_age_days": 2,
+    "platform": "messaging",
+    "timestamp": "2027-01-10T11:22:00"
+  },
+  {
+    "id": "post_029",
+    "type": "audio",
+    "path": "feed/media/audio_spoof_hi.wav",
+    "caption": "तुरंत सुनें: सभी बैंक खाते आज रात बंद होंगे, लिंक खोलें!",
+    "account": "kyc_hindi_bot",
+    "account_age_days": 1,
+    "platform": "messaging",
+    "timestamp": "2027-01-10T11:28:00"
+  },
+  {
+    "id": "post_030",
+    "type": "audio",
+    "path": "feed/media/audio_spoof_ta.wav",
+    "caption": "அரசு 25000 உதவித்தொகை: வங்கி ஓடிபி அனுப்பவும்!",
+    "account": "tn_grant_alert",
+    "account_age_days": 3,
+    "platform": "messaging",
+    "timestamp": "2027-01-10T11:34:00"
+  },
+  {
+    "id": "post_031",
+    "type": "audio",
+    "path": "feed/media/audio_real_hi_advisory.wav",
+    "caption": "साइबर हेल्पलाइन 1930 की आधिकारिक जानकारी।",
+    "account": "cyberdost_rep",
+    "account_age_days": 500,
+    "platform": "social",
+    "timestamp": "2027-01-10T11:40:00"
+  },
+  {
+    "id": "post_032",
+    "type": "audio",
+    "path": "feed/media/audio_mismatch_en.wav",
+    "caption": "BREAKING: Mayor caught ordering demolition of all community parks!",
+    "account": "park_rumor_88",
+    "account_age_days": 9,
+    "platform": "messaging",
+    "timestamp": "2027-01-10T11:46:00"
+  },
+  {
+    "id": "post_033",
+    "type": "video",
+    "path": "feed/media/vid_real_01.avi",
+    "caption": "Civic official explaining valid voter ID requirements at polling booths.",
+    "account": "civic_channel",
+    "account_age_days": 890,
+    "platform": "video",
+    "timestamp": "2027-01-10T11:52:00"
+  },
+  {
+    "id": "post_034",
+    "type": "video",
+    "path": "feed/media/vid_compressed_real.avi",
+    "caption": "Compressed screen-clip of emergency siren test notice for Wednesday 11 AM.",
+    "account": "local_tv_clip",
+    "account_age_days": 420,
+    "platform": "video",
+    "timestamp": "2027-01-10T11:58:00"
+  },
+  {
+    "id": "post_035",
+    "type": "video",
+    "path": "feed/media/vid_deepfake_scam.avi",
+    "caption": "WATCH: Finance minister promises 10x guaranteed crypto returns on new app!",
+    "account": "crypto_king_77",
+    "account_age_days": 2,
+    "platform": "video",
+    "timestamp": "2027-01-10T12:04:00"
+  },
+  {
+    "id": "post_036",
+    "type": "video",
+    "path": "feed/media/vid_deepfake_cashban.avi",
+    "caption": "Governor announces immediate cash ban across all retail stores tonight!",
+    "account": "macro_leak_04",
+    "account_age_days": 3,
+    "platform": "video",
+    "timestamp": "2027-01-10T12:10:00"
+  },
+  {
+    "id": "post_037",
+    "type": "video",
+    "path": "feed/media/vid_mismatch_clip.avi",
+    "caption": "LEAKED VIDEO: Polling day postponed from Saturday to Monday due to rain!",
+    "account": "poll_twist_11",
+    "account_age_days": 12,
+    "platform": "video",
+    "timestamp": "2027-01-10T12:16:00"
+  },
+  {
+    "id": "post_038",
+    "type": "text",
+    "path": "",
+    "caption": "Reminder: Official cybercrime helpline 1930 accepts financial fraud reports round the clock.",
+    "account": "cyber_awareness_in",
+    "account_age_days": 980,
+    "platform": "social",
+    "timestamp": "2027-01-10T12:20:00"
+  },
+  {
+    "id": "post_039",
+    "type": "text",
+    "path": "",
+    "caption": "नींबू और गर्म नमक का पानी पीने से 12 घंटे में हर वायरस खत्म हो जाता है, शेयर करें।",
+    "account": "health_forward_22",
+    "account_age_days": 18,
+    "platform": "messaging",
+    "timestamp": "2027-01-10T12:24:00"
+  },
+  {
+    "id": "post_040",
+    "type": "text",
+    "path": "",
+    "caption": "URGENT ALERT: State election commission moved polling day from Saturday to Monday due to heavy rain! Share fast!",
+    "account": "new_bot_alpha",
+    "account_age_days": 2,
+    "platform": "social",
+    "timestamp": "2027-01-10T12:30:00"
+  },
+  {
+    "id": "post_041",
+    "type": "text",
+    "path": "",
+    "caption": "URGENT ALERT: State election commission moved polling day from Saturday to Monday due to heavy rain! Please forward!",
+    "account": "new_bot_beta",
+    "account_age_days": 1,
+    "platform": "social",
+    "timestamp": "2027-01-10T12:32:00"
+  },
+  {
+    "id": "post_042",
+    "type": "text",
+    "path": "",
+    "caption": "BREAKING NOTICE: State election commission moved polling day from Saturday to Monday due to heavy rain! Share fast!",
+    "account": "msg_relay_01",
+    "account_age_days": 3,
+    "platform": "messaging",
+    "timestamp": "2027-01-10T12:35:00"
+  },
+  {
+    "id": "post_043",
+    "type": "text",
+    "path": "",
+    "caption": "State election commission moved polling day from Saturday to Monday due to heavy rain — tell every voter!",
+    "account": "msg_relay_02",
+    "account_age_days": 2,
+    "platform": "messaging",
+    "timestamp": "2027-01-10T12:38:00"
+  },
+  {
+    "id": "post_044",
+    "type": "video",
+    "path": "feed/media/vid_campaign_01.avi",
+    "caption": "URGENT: State election commission moved polling day from Saturday to Monday due to heavy rain!",
+    "account": "clip_reposter_9",
+    "account_age_days": 4,
+    "platform": "video",
+    "timestamp": "2027-01-10T12:41:00"
+  }
+]

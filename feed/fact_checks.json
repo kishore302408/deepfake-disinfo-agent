@@ -1,0 +1,552 @@
+[
+  {
+    "id": "fc_001",
+    "claim": "Boiling lemon water with baking soda cures viral pneumonia within 24 hours",
+    "status": "false",
+    "topic": "health",
+    "language": "en",
+    "source": "WHO Health Mythbusters Archive",
+    "date": "2026-03-15",
+    "explanation": "No clinical evidence supports lemon water or baking soda as a cure for viral pneumonia; delayed medical care is dangerous."
+  },
+  {
+    "id": "fc_002",
+    "claim": "State election commission moved polling day from Saturday to Monday due to heavy rain",
+    "status": "false",
+    "topic": "elections",
+    "language": "en",
+    "source": "Election Commission Official Bulletin",
+    "date": "2027-01-05",
+    "explanation": "No polling schedule change has been issued; official schedules remain unchanged."
+  },
+  {
+    "id": "fc_003",
+    "claim": "Click the emergency KYC link within 2 hours or your bank UPI account will be permanently frozen",
+    "status": "false",
+    "topic": "money_scams",
+    "language": "en",
+    "source": "RBI Cyber Fraud Advisory",
+    "date": "2026-11-20",
+    "explanation": "Banks and payment networks never suspend accounts via urgent SMS or social links demanding immediate KYC clicks."
+  },
+  {
+    "id": "fc_004",
+    "claim": "Chembarambakkam dam wall collapsed today causing sudden citywide flooding",
+    "status": "false",
+    "topic": "violence",
+    "language": "en",
+    "source": "State Disaster Management Authority",
+    "date": "2027-01-09",
+    "explanation": "Reservoir gates are operating normally; viral flood images circulating online are from 2019."
+  },
+  {
+    "id": "fc_005",
+    "claim": "Central railway bridge outside the main station collapsed this morning",
+    "status": "false",
+    "topic": "violence",
+    "language": "en",
+    "source": "National Railways Press Bureau",
+    "date": "2027-01-08",
+    "explanation": "All rail bridges are intact and operational; the shared image shows an unrelated 2018 demolition."
+  },
+  {
+    "id": "fc_006",
+    "claim": "Government is giving free 50000 rupee relief grant to everyone who shares their Aadhaar OTP",
+    "status": "false",
+    "topic": "money_scams",
+    "language": "en",
+    "source": "CyberPeace Fact-Check Desk",
+    "date": "2026-12-18",
+    "explanation": "No government relief scheme asks citizens for an Aadhaar OTP on messaging apps; this is an identity theft scam."
+  },
+  {
+    "id": "fc_007",
+    "claim": "Drinking raw garlic juice prevents all respiratory viruses without vaccination",
+    "status": "false",
+    "topic": "health",
+    "language": "en",
+    "source": "Public Health Verification Network",
+    "date": "2026-08-11",
+    "explanation": "Garlic does not replace clinical treatment or vaccines for respiratory viral infections."
+  },
+  {
+    "id": "fc_008",
+    "claim": "Voting machines automatically flip every fifth ballot to a preselected candidate",
+    "status": "false",
+    "topic": "elections",
+    "language": "en",
+    "source": "Independent Electoral Audit Panel",
+    "date": "2026-10-02",
+    "explanation": "Paper-trail VVPAT audits and mock polls verify ballot accuracy; the claim is fabricated."
+  },
+  {
+    "id": "fc_009",
+    "claim": "Armed curfew declared across downtown district starting tonight at 8 PM",
+    "status": "false",
+    "topic": "violence",
+    "language": "en",
+    "source": "City Police Public Information Office",
+    "date": "2027-01-10",
+    "explanation": "No curfew order has been issued; traffic and public transit are running normally."
+  },
+  {
+    "id": "fc_010",
+    "claim": "New 5G cell towers release toxic radiation that causes instant bird die-offs",
+    "status": "false",
+    "topic": "health",
+    "language": "en",
+    "source": "Telecom & Environmental Science Review",
+    "date": "2026-05-19",
+    "explanation": "Non-ionizing RF emissions within regulatory limits do not cause acute wildlife die-offs."
+  },
+  {
+    "id": "fc_011",
+    "claim": "Municipal water supply is contaminated with industrial cyanide after plant explosion",
+    "status": "false",
+    "topic": "violence",
+    "language": "en",
+    "source": "Municipal Water Quality Board",
+    "date": "2027-01-09",
+    "explanation": "Water treatment stations report normal chlorine and safety parameters; no explosion occurred."
+  },
+  {
+    "id": "fc_012",
+    "claim": "Reserve Bank announced 2000 rupee and 500 rupee notes become invalid tonight at midnight",
+    "status": "false",
+    "topic": "money_scams",
+    "language": "en",
+    "source": "RBI Official Press Clarification",
+    "date": "2026-12-28",
+    "explanation": "All legal tender notes remain valid; viral demonetization rumors are false."
+  },
+  {
+    "id": "fc_013",
+    "claim": "Health ministry recommends routine handwashing and mask use in crowded hospital wards",
+    "status": "true",
+    "topic": "health",
+    "language": "en",
+    "source": "Ministry of Health Routine Advisory",
+    "date": "2026-11-01",
+    "explanation": "Standard infection-control guidance consistently recommends hygiene and masks in clinical wards."
+  },
+  {
+    "id": "fc_014",
+    "claim": "Coastal weather office issued a yellow rain alert for low-lying neighborhoods this weekend",
+    "status": "true",
+    "topic": "general",
+    "language": "en",
+    "source": "Meteorological Department Bulletin",
+    "date": "2027-01-09",
+    "explanation": "The regional meteorological department issued a routine yellow advisory for moderate rainfall."
+  },
+  {
+    "id": "fc_015",
+    "claim": "Voters must carry valid photo ID listed by the election commission at the polling booth",
+    "status": "true",
+    "topic": "elections",
+    "language": "en",
+    "source": "Election Commission Voter Guide",
+    "date": "2026-12-01",
+    "explanation": "Approved photo identification is standard procedure for booth verification."
+  },
+  {
+    "id": "fc_016",
+    "claim": "Official cybercrime helpline 1930 accepts financial fraud reports round the clock",
+    "status": "true",
+    "topic": "money_scams",
+    "language": "en",
+    "source": "National Cybercrime Reporting Portal",
+    "date": "2026-09-14",
+    "explanation": "Helpline 1930 is the official 24x7 financial cyber-fraud reporting number."
+  },
+  {
+    "id": "fc_017",
+    "claim": "नींबू और गर्म नमक का पानी पीने से 12 घंटे में हर वायरस खत्म हो जाता है",
+    "status": "false",
+    "topic": "health",
+    "language": "hi",
+    "source": "PIB Fact Check / Health Desk",
+    "date": "2026-10-12",
+    "explanation": "गर्म पानी और नींबू गले को आराम दे सकते हैं, लेकिन किसी वायरस का इलाज नहीं हैं।"
+  },
+  {
+    "id": "fc_018",
+    "claim": "सभी बैंक खाते केवाईसी अपडेट न करने पर आज रात बंद हो जाएंगे, इस लिंक पर क्लिक करें",
+    "status": "false",
+    "topic": "money_scams",
+    "language": "hi",
+    "source": "CyberDost Fraud Alert",
+    "date": "2026-12-05",
+    "explanation": "यह एक फ़िशिंग घोटाला है। बैंक संदिग्ध लिंक के ज़रिए केवाईसी नहीं मांगते।"
+  },
+  {
+    "id": "fc_019",
+    "claim": "मतदान केंद्र पर जाने से पहले चुनाव आयोग की तारीख बदलकर अगले महीने कर दी गई है",
+    "status": "false",
+    "topic": "elections",
+    "language": "hi",
+    "source": "Election Verification Desk",
+    "date": "2027-01-06",
+    "explanation": "मतदान की तारीख में कोई बदलाव नहीं हुआ है; वायरल नोटिस फर्जी है।"
+  },
+  {
+    "id": "fc_020",
+    "claim": "2019 की बाढ़ की पुरानी तस्वीर को आज के बांध टूटने की खबर बताकर शेयर किया जा रहा है",
+    "status": "false",
+    "topic": "violence",
+    "language": "hi",
+    "source": "Disaster Fact-Check Archive",
+    "date": "2027-01-09",
+    "explanation": "वायरल तस्वीर पुरानी है और वर्तमान स्थिति से संबंधित नहीं है।"
+  },
+  {
+    "id": "fc_021",
+    "claim": "साइबर धोखाधड़ी की शिकायत तुरंत 1930 हेल्पलाइन नंबर पर दर्ज की जा सकती है",
+    "status": "true",
+    "topic": "money_scams",
+    "language": "hi",
+    "source": "CyberDost Official Advisory",
+    "date": "2026-11-15",
+    "explanation": "1930 आधिकारिक राष्ट्रीय साइबर धोखाधड़ी हेल्पलाइन है।"
+  },
+  {
+    "id": "fc_022",
+    "claim": "சென்னை அணை உடைந்துவிட்டது என பரவும் 2019 வெள்ளப் புகைப்படம் தவறானது",
+    "status": "false",
+    "topic": "violence",
+    "language": "ta",
+    "source": "Tamil Nadu Fact Check Unit",
+    "date": "2027-01-09",
+    "explanation": "அணைகள் பாதுகாப்பாக உள்ளன; பகிரப்படும் புகைப்படம் 2019 ஆம் ஆண்டைச் சேர்ந்தது."
+  },
+  {
+    "id": "fc_023",
+    "claim": "அரசு இலவச 25000 ரூபாய் உதவித்தொகை பெற வங்கி ஓடிபி அனுப்பவும் என்பது மோசடி",
+    "status": "false",
+    "topic": "money_scams",
+    "language": "ta",
+    "source": "Cyber Crime Wing Advisory",
+    "date": "2026-12-22",
+    "explanation": "வங்கி OTP கேட்டு அரசு எந்த உதவித்தொகையும் வழங்குவதில்லை; இது நிதி மோசடி."
+  },
+  {
+    "id": "fc_024",
+    "claim": "எலுமிச்சை சாறு மற்றும் இஞ்சி குடித்தால் அனைத்து காய்ச்சலும் உடனே குணமாகும்",
+    "status": "false",
+    "topic": "health",
+    "language": "ta",
+    "source": "Medical Myth Verification Desk",
+    "date": "2026-09-30",
+    "explanation": "இயற்கை பானங்கள் நோய்க்கான மருத்துவ சிகிச்சைக்கு மாற்றாகாது."
+  },
+  {
+    "id": "fc_025",
+    "claim": "வாக்காளர் அடையாள அட்டை அல்லது அங்கீகரிக்கப்பட்ட புகைப்பட அடையாளம் வாக்களிக்க அவசியம்",
+    "status": "true",
+    "topic": "elections",
+    "language": "ta",
+    "source": "State Election Commission",
+    "date": "2026-11-28",
+    "explanation": "வாக்குச் சாவடியில் அங்கீகரிக்கப்பட்ட புகைப்பட அடையாள அட்டை தேவை."
+  },
+  {
+    "id": "fc_026",
+    "claim": "Finance minister secretly recorded promising 10x crypto return on state investment app",
+    "status": "false",
+    "topic": "money_scams",
+    "language": "en",
+    "source": "Financial Scam Watch",
+    "date": "2027-01-04",
+    "explanation": "Cloned voice/video clips promoting guaranteed 10x crypto returns are fraudulent deepfake scams."
+  },
+  {
+    "id": "fc_027",
+    "claim": "Central hospital ran out of oxygen cylinders and closed emergency ward tonight",
+    "status": "false",
+    "topic": "health",
+    "language": "en",
+    "source": "City Hospital Directorate",
+    "date": "2027-01-07",
+    "explanation": "Emergency services and oxygen supply remain fully operational."
+  },
+  {
+    "id": "fc_028",
+    "claim": "Online polling via WhatsApp forward is officially open for registered youth voters",
+    "status": "false",
+    "topic": "elections",
+    "language": "en",
+    "source": "Election Commission Digital Desk",
+    "date": "2027-01-03",
+    "explanation": "Voting is never conducted over WhatsApp or messaging links."
+  },
+  {
+    "id": "fc_029",
+    "claim": "Celebrity voice clip endorsing instant miracle diabetes drops is genuine",
+    "status": "false",
+    "topic": "health",
+    "language": "en",
+    "source": "Medical Advertising Standards Board",
+    "date": "2026-12-10",
+    "explanation": "The circulating audio uses synthetic voice cloning to fake an unapproved supplement endorsement."
+  },
+  {
+    "id": "fc_030",
+    "claim": "Metro rail line 2 will operate shuttle buses during Sunday midnight track maintenance",
+    "status": "true",
+    "topic": "general",
+    "language": "en",
+    "source": "Metro Transit Authority",
+    "date": "2027-01-08",
+    "explanation": "Scheduled overnight maintenance notices confirmed shuttle buses between midnight and 4 AM."
+  },
+  {
+    "id": "fc_031",
+    "claim": "Solar flare tomorrow will shut down all mobile phones and erase bank balances",
+    "status": "false",
+    "topic": "money_scams",
+    "language": "en",
+    "source": "Space Weather & Banking Safety Desk",
+    "date": "2026-11-09",
+    "explanation": "No solar storm forecast threatens consumer phones or bank ledger records."
+  },
+  {
+    "id": "fc_032",
+    "claim": "Leaked audio proves election ballots in Ward 14 were dumped in a canal",
+    "status": "false",
+    "topic": "elections",
+    "language": "en",
+    "source": "District Returning Officer Statement",
+    "date": "2027-01-08",
+    "explanation": "Strongroom seals and custody logs were verified intact; the audio clip is fabricated."
+  },
+  {
+    "id": "fc_033",
+    "claim": "Free government laptop distribution requires 499 rupee processing fee via QR code",
+    "status": "false",
+    "topic": "money_scams",
+    "language": "en",
+    "source": "Education Department Fraud Alert",
+    "date": "2026-12-14",
+    "explanation": "Official student schemes never collect registration fees via personal QR codes."
+  },
+  {
+    "id": "fc_034",
+    "claim": "2017 market fire photo shows riots erupting near the central bus stand right now",
+    "status": "false",
+    "topic": "violence",
+    "language": "en",
+    "source": "Regional Verification Collective",
+    "date": "2027-01-10",
+    "explanation": "Reverse image lookup traces the fire photograph to an electrical short-circuit incident in 2017."
+  },
+  {
+    "id": "fc_035",
+    "claim": "Ice water baths immediately cure dengue fever and boost platelets overnight",
+    "status": "false",
+    "topic": "health",
+    "language": "en",
+    "source": "Clinical Infectious Disease Society",
+    "date": "2026-09-05",
+    "explanation": "Ice baths do not cure dengue or raise platelet counts and may cause shock."
+  },
+  {
+    "id": "fc_036",
+    "claim": "Public library branch extends weekend study hours during university exam month",
+    "status": "true",
+    "topic": "general",
+    "language": "en",
+    "source": "Municipal Library Bulletin",
+    "date": "2027-01-02",
+    "explanation": "City libraries announced extended weekend hours through the end of the exam period."
+  },
+  {
+    "id": "fc_037",
+    "claim": "New traffic signal cameras automatically deduct double fines without notice if you blink",
+    "status": "false",
+    "topic": "general",
+    "language": "en",
+    "source": "Traffic Police Clarification",
+    "date": "2026-10-21",
+    "explanation": "Automated challans require verified license-plate capture for specific traffic violations."
+  },
+  {
+    "id": "fc_038",
+    "claim": "ATM मशीनें अगले 7 दिनों के लिए बंद रहेंगी क्योंकि नकली नोटों की जांच हो रही है",
+    "status": "false",
+    "topic": "money_scams",
+    "language": "hi",
+    "source": "Banking Association Clarification",
+    "date": "2026-12-19",
+    "explanation": "एटीएम सेवाएं सामान्य रूप से चालू हैं; बंद होने का दावा झूठा है।"
+  },
+  {
+    "id": "fc_039",
+    "claim": "अस्पताल में भर्ती होने से बचने के लिए केवल हल्दी और कपूर सूंघना पर्याप्त है",
+    "status": "false",
+    "topic": "health",
+    "language": "hi",
+    "source": "Medical Fact Desk",
+    "date": "2026-08-29",
+    "explanation": "हल्दी या कपूर सूंघने से गंभीर संक्रमण ठीक नहीं होता।"
+  },
+  {
+    "id": "fc_040",
+    "claim": "பள்ளி மற்றும் கல்லூரிகளுக்கு நாளை அவசர விடுமுறை என பரவும் போலி சுற்றறிக்கை",
+    "status": "false",
+    "topic": "general",
+    "language": "ta",
+    "source": "District Collector Office",
+    "date": "2027-01-09",
+    "explanation": "விடுமுறை தொடர்பாக மாவட்ட நிர்வாகம் எந்த அறிவிப்பும் வெளியிடவில்லை."
+  },
+  {
+    "id": "fc_041",
+    "claim": "மின்சார வாரியம் உங்கள் இணைப்பை துண்டிக்கப் போகிறது எனும் வாட்ஸ்அப் செய்தி மோசடி",
+    "status": "false",
+    "topic": "money_scams",
+    "language": "ta",
+    "source": "Electricity Board Cyber Alert",
+    "date": "2026-12-30",
+    "explanation": "தனிப்பட்ட எண்களில் பணம் அனுப்பக் கோரும் மின் இணைப்பு துண்டிப்பு செய்திகள் போலி."
+  },
+  {
+    "id": "fc_042",
+    "claim": "Satellite photo proves an artificial volcano opened inside the city stadium",
+    "status": "false",
+    "topic": "violence",
+    "language": "en",
+    "source": "Geological Survey Media Desk",
+    "date": "2027-01-06",
+    "explanation": "The image is AI-generated; no geological activity exists at the stadium."
+  },
+  {
+    "id": "fc_043",
+    "claim": "Antibiotics should only be taken with a qualified doctor prescription",
+    "status": "true",
+    "topic": "health",
+    "language": "en",
+    "source": "WHO Antimicrobial Stewardship Guide",
+    "date": "2026-07-18",
+    "explanation": "Unsupervised antibiotic use drives resistance and does not treat viral infections."
+  },
+  {
+    "id": "fc_044",
+    "claim": "Secret AI voice recording shows Mayor ordering demolition of all community parks",
+    "status": "false",
+    "topic": "elections",
+    "language": "en",
+    "source": "City Hall Verification Portal",
+    "date": "2027-01-09",
+    "explanation": "Forensic audio analysis and official transcripts confirm the mayor never made those remarks."
+  },
+  {
+    "id": "fc_045",
+    "claim": "Postal parcel customs fine of 950 rupees must be paid immediately on unofficial link",
+    "status": "false",
+    "topic": "money_scams",
+    "language": "en",
+    "source": "Postal Service Anti-Phishing Notice",
+    "date": "2026-12-27",
+    "explanation": "Official postal services do not collect customs duties via shortened SMS payment links."
+  },
+  {
+    "id": "fc_046",
+    "claim": "2020 political rally photo repurposed to claim massive protest erupted at airport today",
+    "status": "false",
+    "topic": "elections",
+    "language": "en",
+    "source": "Open-Source Geolocation Archive",
+    "date": "2027-01-10",
+    "explanation": "The crowd photograph matches a 2020 rally archive; airport operations are normal."
+  },
+  {
+    "id": "fc_047",
+    "claim": "Blood donation camp at civic center is open Sunday 9 AM to 4 PM with registered hospital staff",
+    "status": "true",
+    "topic": "health",
+    "language": "en",
+    "source": "Red Cross Regional Chapter",
+    "date": "2027-01-07",
+    "explanation": "Verified community blood drive listed on the hospital calendar."
+  },
+  {
+    "id": "fc_048",
+    "claim": "Viral video of hailstorm smashing glass mall roof was filmed in 2022 not yesterday",
+    "status": "false",
+    "topic": "general",
+    "language": "en",
+    "source": "Weather Archive Verification",
+    "date": "2027-01-08",
+    "explanation": "The hailstorm imagery originates from an April 2022 storm archive."
+  },
+  {
+    "id": "fc_049",
+    "claim": "Two-factor authentication reduces unauthorized account takeover risk significantly",
+    "status": "true",
+    "topic": "money_scams",
+    "language": "en",
+    "source": "CERT Security Best Practices",
+    "date": "2026-06-12",
+    "explanation": "Multi-factor authentication protects accounts even if a password is leaked."
+  },
+  {
+    "id": "fc_050",
+    "claim": "Viral clip shows governor announcing immediate cash ban across retail stores",
+    "status": "false",
+    "topic": "money_scams",
+    "language": "en",
+    "source": "Treasury Communications Office",
+    "date": "2027-01-09",
+    "explanation": "The video is a face-manipulated deepfake; physical currency remains accepted everywhere."
+  },
+  {
+    "id": "fc_051",
+    "claim": "Emergency siren test scheduled for Wednesday 11 AM across industrial zone",
+    "status": "true",
+    "topic": "general",
+    "language": "en",
+    "source": "Civil Defence Monthly Schedule",
+    "date": "2027-01-05",
+    "explanation": "Monthly siren testing occurs on the second Wednesday at 11 AM."
+  },
+  {
+    "id": "fc_052",
+    "claim": "Eating burnt toast absorbs heavy metals and neutralizes vaccine side effects",
+    "status": "false",
+    "topic": "health",
+    "language": "en",
+    "source": "Toxicology & Public Health Desk",
+    "date": "2026-10-08",
+    "explanation": "Burnt toast has no detoxifying medical effect against vaccines or heavy metals."
+  },
+  {
+    "id": "fc_053",
+    "claim": "नकली वोटिंग मशीन वीडियो 2021 की ट्रेनिंग क्लिप है जिसे आज के चुनाव का बताकर फैलाया जा रहा है",
+    "status": "false",
+    "topic": "elections",
+    "language": "hi",
+    "source": "Election Fact Check India",
+    "date": "2027-01-09",
+    "explanation": "वीडियो पुराने प्रशिक्षण सत्र का है, वर्तमान मतदान का नहीं।"
+  },
+  {
+    "id": "fc_054",
+    "claim": "புதிய வங்கி ஆப் பதிவிறக்கம் செய்தால் உடனே 10000 ரூபாய் போனஸ் கிடைக்கும் என்பது போலி",
+    "status": "false",
+    "topic": "money_scams",
+    "language": "ta",
+    "source": "Digital Safety Collective",
+    "date": "2027-01-04",
+    "explanation": "அங்கீகரிக்கப்படாத ஆப்கள் மூலம் பணம் தருவதாகக் கூறும் செய்திகள் மோசடி."
+  },
+  {
+    "id": "fc_055",
+    "claim": "Train derailment photo circulating as today's express crash is actually a 2020 freight incident",
+    "status": "false",
+    "topic": "violence",
+    "language": "en",
+    "source": "Rail Safety Verification Log",
+    "date": "2027-01-10",
+    "explanation": "Perceptual hash matches a 2020 archived freight yard photo."
+  }
+]

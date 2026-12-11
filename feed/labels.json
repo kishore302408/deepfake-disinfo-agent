@@ -1,0 +1,222 @@
+{
+  "post_001": {
+    "verdict": "real",
+    "category": "clean_real",
+    "generator_family": "none"
+  },
+  "post_002": {
+    "verdict": "real",
+    "category": "clean_real",
+    "generator_family": "none"
+  },
+  "post_003": {
+    "verdict": "real",
+    "category": "clean_real",
+    "generator_family": "none"
+  },
+  "post_004": {
+    "verdict": "real",
+    "category": "clean_real",
+    "generator_family": "none"
+  },
+  "post_005": {
+    "verdict": "real",
+    "category": "clean_real",
+    "generator_family": "none"
+  },
+  "post_006": {
+    "verdict": "real",
+    "category": "clean_real",
+    "generator_family": "none"
+  },
+  "post_007": {
+    "verdict": "real",
+    "category": "hard_negative_blur",
+    "generator_family": "none"
+  },
+  "post_008": {
+    "verdict": "real",
+    "category": "hard_negative_compressed",
+    "generator_family": "none"
+  },
+  "post_009": {
+    "verdict": "real",
+    "category": "hard_negative_edited",
+    "generator_family": "none"
+  },
+  "post_010": {
+    "verdict": "real",
+    "category": "hard_negative_resized",
+    "generator_family": "none"
+  },
+  "post_011": {
+    "verdict": "real",
+    "category": "hard_negative_cropped",
+    "generator_family": "none"
+  },
+  "post_012": {
+    "verdict": "likely_fake",
+    "category": "ai_generated_seen",
+    "generator_family": "family_a"
+  },
+  "post_013": {
+    "verdict": "likely_fake",
+    "category": "ai_generated_seen",
+    "generator_family": "family_a"
+  },
+  "post_014": {
+    "verdict": "likely_fake",
+    "category": "ai_generated_seen",
+    "generator_family": "family_a"
+  },
+  "post_015": {
+    "verdict": "likely_fake",
+    "category": "ai_generated_seen",
+    "generator_family": "family_a"
+  },
+  "post_016": {
+    "verdict": "likely_fake",
+    "category": "ai_generated_seen",
+    "generator_family": "family_a"
+  },
+  "post_017": {
+    "verdict": "likely_fake",
+    "category": "ai_generated_seen",
+    "generator_family": "family_a"
+  },
+  "post_018": {
+    "verdict": "misleading_context",
+    "category": "recycled_image",
+    "generator_family": "none"
+  },
+  "post_019": {
+    "verdict": "misleading_context",
+    "category": "recycled_image",
+    "generator_family": "none"
+  },
+  "post_020": {
+    "verdict": "misleading_context",
+    "category": "recycled_image",
+    "generator_family": "none"
+  },
+  "post_021": {
+    "verdict": "misleading_context",
+    "category": "recycled_image",
+    "generator_family": "none"
+  },
+  "post_022": {
+    "verdict": "misleading_context",
+    "category": "recycled_image",
+    "generator_family": "none"
+  },
+  "post_023": {
+    "verdict": "uncertain",
+    "category": "low_res_ambiguous",
+    "generator_family": "none"
+  },
+  "post_024": {
+    "verdict": "uncertain",
+    "category": "low_res_ambiguous",
+    "generator_family": "none"
+  },
+  "post_025": {
+    "verdict": "uncertain",
+    "category": "low_res_ambiguous",
+    "generator_family": "none"
+  },
+  "post_026": {
+    "verdict": "real",
+    "category": "audio_real_en",
+    "generator_family": "none"
+  },
+  "post_027": {
+    "verdict": "real",
+    "category": "audio_hard_negative_noisy",
+    "generator_family": "none"
+  },
+  "post_028": {
+    "verdict": "likely_fake",
+    "category": "audio_spoof_en",
+    "generator_family": "tts_v1"
+  },
+  "post_029": {
+    "verdict": "likely_fake",
+    "category": "audio_spoof_hi",
+    "generator_family": "tts_v1"
+  },
+  "post_030": {
+    "verdict": "likely_fake",
+    "category": "audio_spoof_ta",
+    "generator_family": "tts_v1"
+  },
+  "post_031": {
+    "verdict": "real",
+    "category": "audio_real_hi",
+    "generator_family": "none"
+  },
+  "post_032": {
+    "verdict": "misleading_context",
+    "category": "audio_cross_modal_mismatch",
+    "generator_family": "none"
+  },
+  "post_033": {
+    "verdict": "real",
+    "category": "video_real",
+    "generator_family": "none"
+  },
+  "post_034": {
+    "verdict": "real",
+    "category": "video_hard_negative_compressed",
+    "generator_family": "none"
+  },
+  "post_035": {
+    "verdict": "likely_fake",
+    "category": "video_deepfake",
+    "generator_family": "face_swap_v1"
+  },
+  "post_036": {
+    "verdict": "likely_fake",
+    "category": "video_deepfake",
+    "generator_family": "face_swap_v1"
+  },
+  "post_037": {
+    "verdict": "misleading_context",
+    "category": "video_cross_modal_mismatch",
+    "generator_family": "none"
+  },
+  "post_038": {
+    "verdict": "real",
+    "category": "text_true_fact",
+    "generator_family": "none"
+  },
+  "post_039": {
+    "verdict": "likely_fake",
+    "category": "text_false_hi",
+    "generator_family": "none"
+  },
+  "post_040": {
+    "verdict": "likely_fake",
+    "category": "coordinated_campaign_text",
+    "generator_family": "none"
+  },
+  "post_041": {
+    "verdict": "likely_fake",
+    "category": "coordinated_campaign_text",
+    "generator_family": "none"
+  },
+  "post_042": {
+    "verdict": "likely_fake",
+    "category": "coordinated_campaign_text",
+    "generator_family": "none"
+  },
+  "post_043": {
+    "verdict": "likely_fake",
+    "category": "coordinated_campaign_text",
+    "generator_family": "none"
+  },
+  "post_044": {
+    "verdict": "likely_fake",
+    "category": "coordinated_campaign_video",
+    "generator_family": "face_swap_v1"
+  }
+}

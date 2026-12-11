@@ -1,0 +1,56 @@
+{
+  "ece": 0.0988,
+  "bins": [
+    {
+      "bin": "0.55-0.70",
+      "count": 3,
+      "mean_confidence": 0.55,
+      "empirical_accuracy": 1.0
+    },
+    {
+      "bin": "0.70-0.85",
+      "count": 7,
+      "mean_confidence": 0.8036,
+      "empirical_accuracy": 0.8571
+    },
+    {
+      "bin": "0.85-1.00",
+      "count": 34,
+      "mean_confidence": 0.9229,
+      "empirical_accuracy": 1.0
+    }
+  ],
+  "threshold_sweep": [
+    {
+      "abstain_threshold": 0.55,
+      "exact_accuracy": 0.9773,
+      "selective_accuracy": 0.9756,
+      "abstain_count": 3
+    },
+    {
+      "abstain_threshold": 0.6,
+      "exact_accuracy": 0.9773,
+      "selective_accuracy": 0.9756,
+      "abstain_count": 3
+    },
+    {
+      "abstain_threshold": 0.62,
+      "exact_accuracy": 0.9773,
+      "selective_accuracy": 0.9756,
+      "abstain_count": 3
+    },
+    {
+      "abstain_threshold": 0.68,
+      "exact_accuracy": 0.9773,
+      "selective_accuracy": 0.9756,
+      "abstain_count": 3
+    },
+    {
+      "abstain_threshold": 0.75,
+      "exact_accuracy": 0.9773,
+      "selective_accuracy": 0.9756,
+      "abstain_count": 3
+    }
+  ],
+  "chosen_abstain_threshold": 0.62
+}

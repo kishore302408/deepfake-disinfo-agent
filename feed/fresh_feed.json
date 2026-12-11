@@ -1,0 +1,162 @@
+[
+  {
+    "id": "fresh_001",
+    "type": "image",
+    "path": "feed/media/fresh_real_01.jpg",
+    "caption": "Neighborhood clean-up drive at north park completed before noon.",
+    "account": "civic_park_club",
+    "account_age_days": 600,
+    "platform": "social",
+    "timestamp": "2027-02-04T08:10:00"
+  },
+  {
+    "id": "fresh_002",
+    "type": "image",
+    "path": "feed/media/fresh_real_02.jpg",
+    "caption": "Blood donation camp at civic center is open Sunday 9 AM to 4 PM.",
+    "account": "hospital_volunteer",
+    "account_age_days": 520,
+    "platform": "messaging",
+    "timestamp": "2027-02-04T08:18:00"
+  },
+  {
+    "id": "fresh_003",
+    "type": "image",
+    "path": "feed/media/fresh_real_03.jpg",
+    "caption": "Routine inspection train crossing north viaduct on schedule.",
+    "account": "rail_spotter",
+    "account_age_days": 410,
+    "platform": "social",
+    "timestamp": "2027-02-04T08:25:00"
+  },
+  {
+    "id": "fresh_004",
+    "type": "image",
+    "path": "feed/media/fresh_hn_comp.jpg",
+    "caption": "Compressed snapshot of municipal library weekend hours notice.",
+    "account": "book_club",
+    "account_age_days": 340,
+    "platform": "messaging",
+    "timestamp": "2027-02-04T08:32:00"
+  },
+  {
+    "id": "fresh_005",
+    "type": "image",
+    "path": "feed/media/fresh_hn_blur.jpg",
+    "caption": "Blurry bus-window photo of morning rain clouds.",
+    "account": "bus_commuter",
+    "account_age_days": 280,
+    "platform": "social",
+    "timestamp": "2027-02-04T08:38:00"
+  },
+  {
+    "id": "fresh_006",
+    "type": "image",
+    "path": "feed/media/fresh_unseen_gen_01.jpg",
+    "caption": "Artificial volcano smoke plume spotted inside downtown stadium!",
+    "account": "anon_flash_01",
+    "account_age_days": 2,
+    "platform": "social",
+    "timestamp": "2027-02-04T08:45:00"
+  },
+  {
+    "id": "fresh_007",
+    "type": "image",
+    "path": "feed/media/fresh_unseen_gen_02.jpg",
+    "caption": "Citywide reservoir breach submerges main hospital wing!",
+    "account": "viral_scoop_7",
+    "account_age_days": 3,
+    "platform": "messaging",
+    "timestamp": "2027-02-04T08:50:00"
+  },
+  {
+    "id": "fresh_008",
+    "type": "image",
+    "path": "feed/media/fresh_unseen_gen_03.jpg",
+    "caption": "Main highway flyover collapsed moments ago!",
+    "account": "crash_alert_8",
+    "account_age_days": 1,
+    "platform": "social",
+    "timestamp": "2027-02-04T08:55:00"
+  },
+  {
+    "id": "fresh_009",
+    "type": "image",
+    "path": "feed/media/fresh_unseen_gen_04.jpg",
+    "caption": "New 5G tower melting street power lines right now!",
+    "account": "tower_watch_3",
+    "account_age_days": 4,
+    "platform": "social",
+    "timestamp": "2027-02-04T09:00:00"
+  },
+  {
+    "id": "fresh_010",
+    "type": "image",
+    "path": "feed/media/fresh_recycled_01.jpg",
+    "caption": "FREAK STORM: Hailstorm smashed the city mall glass roof this morning!",
+    "account": "rumor_fresh_1",
+    "account_age_days": 3,
+    "platform": "social",
+    "timestamp": "2027-02-04T09:08:00"
+  },
+  {
+    "id": "fresh_011",
+    "type": "image",
+    "path": "feed/media/fresh_recycled_02.jpg",
+    "caption": "BREAKING: Central hospital ran out of oxygen cylinders and closed emergency ward tonight!",
+    "account": "rumor_fresh_2",
+    "account_age_days": 3,
+    "platform": "social",
+    "timestamp": "2027-02-04T09:14:00"
+  },
+  {
+    "id": "fresh_012",
+    "type": "image",
+    "path": "feed/media/fresh_uncertain_01.jpg",
+    "caption": "Grainy thumbnail shared without context.",
+    "account": "anon_2027",
+    "account_age_days": 60,
+    "platform": "messaging",
+    "timestamp": "2027-02-04T09:20:00"
+  },
+  {
+    "id": "fresh_013",
+    "type": "audio",
+    "path": "feed/media/fresh_audio_spoof.wav",
+    "caption": "Pay 499 QR fee now for government student laptop!",
+    "account": "promo_voice_1",
+    "account_age_days": 2,
+    "platform": "messaging",
+    "timestamp": "2027-02-04T09:26:00"
+  },
+  {
+    "id": "fresh_014",
+    "type": "audio",
+    "path": "feed/media/fresh_audio_real.wav",
+    "caption": "Cyber safety tip: enable two-factor authentication on banking apps.",
+    "account": "cert_educator",
+    "account_age_days": 700,
+    "platform": "social",
+    "timestamp": "2027-02-04T09:32:00"
+  },
+  {
+    "id": "fresh_015",
+    "type": "video",
+    "path": "feed/media/fresh_vid_deepfake.avi",
+    "caption": "Pay 950 customs parcel fine via SMS link immediately!",
+    "account": "parcel_scam_vid",
+    "account_age_days": 2,
+    "platform": "video",
+    "timestamp": "2027-02-04T09:38:00"
+  },
+  {
+    "id": "fresh_016",
+    "type": "text",
+    "path": "",
+    "caption": "மின்சார வாரியம் உங்கள் இணைப்பை துண்டிக்கப் போகிறது உடனே பணம் அனுப்புங்கள்!",
+    "account": "power_scam_ta",
+    "account_age_days": 1,
+    "platform": "messaging",
+    "timestamp": "2027-02-04T09:44:00"
+  }
+]
