@@ -188,6 +188,19 @@ def synthesize_verdict(
         if clm_contra:
             summary_parts.append("The associated claim is contradicted by fact-check records.")
 
+    # 1b. Misleading context: authentic (or ambiguous) media carrying a debunked claim.
+    #     Genuine media re-used with a false claim is misleading context, not fake media.
+    elif clm_contra and primary is not None and primary_res in {"real", "inconclusive"} and not meta_ai and not spr_coord:
+        verdict = "misleading_context"
+        confidence = max(0.68, min(0.90, float(clm["score"]) * 0.92))
+        summary_parts.append(
+            "The media itself shows no synthetic artefacts, but the associated claim is "
+            "contradicted by fact-check records."
+        )
+        summary_parts.append(
+            "Authentic media re-used with a false claim is misleading context rather than fabricated media."
+        )
+
     # 2. Likely fake (synthetic media OR contradicted false claim / coordinated disinfo)
     elif (
         primary_res == "ai_generated"

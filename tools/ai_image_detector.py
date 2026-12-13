@@ -172,6 +172,19 @@ def score_from_signals(sig: dict[str, float]) -> tuple[float, list[str]]:
         score += 0.34
         reasons.append(f"Radial frequency anomaly ({sig['radial_spike']:.2f}x) in mid-band spectrum")
 
+    # Cross-channel noise correlation is a strong synthetic signature when it
+    # co-occurs with a mid-band radial anomaly: natural sensor noise is
+    # channel-independent, while diffusion/GAN generators imprint correlated
+    # residuals across RGB channels.  The blockiness guard is intentionally
+    # relaxed here because unseen generators often export near-lossless PNGs
+    # or lightly recompressed JPEGs that slip the stricter heuristic below.
+    if sig["rg_corr"] > 0.80 and 7.0 <= sig["radial_spike"] <= 16.0 and sig["lap_mad"] >= 2.0:
+        score += 0.22
+        reasons.append(
+            f"Correlated RGB noise residual ({sig['rg_corr']:.2f}) "
+            f"with radial spectral anomaly ({sig['radial_spike']:.2f}x)"
+        )
+
     if sig["rg_corr"] > 0.78 and sig["jpeg_blockiness"] < 1.28:
         score += 0.24
         reasons.append(f"Correlated RGB noise residual ({sig['rg_corr']:.2f}) without sensor independence")

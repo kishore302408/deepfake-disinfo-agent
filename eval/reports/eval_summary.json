@@ -1,6 +1,6 @@
 {
   "total_items": 44,
-  "exact_accuracy": 0.9773,
+  "exact_accuracy": 1.0,
   "harmful_precision": 1.0,
   "harmful_recall": 1.0,
   "harmful_f1": 1.0,
@@ -18,8 +18,8 @@
       "real": 0
     },
     "misleading_context": {
-      "likely_fake": 1,
-      "misleading_context": 6,
+      "likely_fake": 0,
+      "misleading_context": 7,
       "uncertain": 0,
       "real": 0
     },
