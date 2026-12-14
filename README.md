@@ -2,6 +2,8 @@
 
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/deploy?repository=kishore302408/deepfake-disinfo-agent&branch=main&mainModule=dashboard/app.py)
 
+**[🔗 Live demo](https://kishore302408-deepfake-disinfo-agent-dashboardapp-jofozo.streamlit.app/)**
+
 An autonomous multi-modal agentic system built for **CyberPeace ISR Hackathon — Problem 1: Agentic AI Tools**. It continuously watches simulated social, messaging, and video feeds, orchestrates 8 forensic verification tools, detects coordinated multi-account spread, ranks items by `confidence × harm × spread`, and explains every verdict in plain language — choosing `"uncertain"` instead of guessing when evidence is weak or conflicting.
 
 ## Deploy to Streamlit Community Cloud
